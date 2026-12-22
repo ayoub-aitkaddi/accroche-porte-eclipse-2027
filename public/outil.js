@@ -1,0 +1,3 @@
+{const v=document.getElementById('wv'),l=document.getElementById('wl'),f=document.getElementById('wf'),c=document.getElementById('wc'),b=document.getElementById('wb'),o=document.getElementById('wo');
+const m=()=>{const q='/widget.html?city='+v.value+'&lang='+l.value;f.src=q;c.value='<iframe src="'+b.dataset.base+q.replace('&','&amp;')+'" title="Eclipse 2027 countdown" width="100%" height="250" style="border:0;max-width:420px" loading="lazy"></iframe>';o.textContent=''};
+v.onchange=l.onchange=m;b.onclick=async()=>{c.select();try{await navigator.clipboard.writeText(c.value);o.textContent=b.dataset.ok}catch{document.execCommand('copy')}};m()}
