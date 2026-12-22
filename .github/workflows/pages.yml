@@ -25,6 +25,14 @@ jobs:
               if n != s: f.write_text(n, encoding="utf-8")
               if "@@" in n: sys.exit(f"Champ restant dans {f}")
           P
+      - name: Copier le site chez OVH (seulement si le mot de passe FTP est enregistré)
+        env:
+          LFTP_PASSWORD: ${{ secrets.OVH_FTP_MOTDEPASSE }}
+        run: |
+          if [ -z "$LFTP_PASSWORD" ]; then echo "Pas de mot de passe FTP : étape ignorée"; exit 0; fi
+          sudo apt-get install -y -qq lftp >/dev/null
+          cp -r public /tmp/ovh && rm -f /tmp/ovh/CNAME && cp ovh/.htaccess /tmp/ovh/
+          lftp --env-password -u eclipsd ftp.cluster129.hosting.ovh.net -e "set cmd:fail-exit yes; set ftp:ssl-force yes; set ftp:ssl-protect-data yes; set ssl:verify-certificate yes; set net:timeout 20; set net:max-retries 3; mirror -R --parallel=4 --no-perms /tmp/ovh www; bye"
       - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
       - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
         with: {path: public}
