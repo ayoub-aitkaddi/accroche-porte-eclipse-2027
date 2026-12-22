@@ -9,4 +9,8 @@ if(g&&b){b.classList.add('grand');new IntersectionObserver(([e])=>b.classList.to
 // Apparition en descendant : seulement ce qui est encore sous l'écran, donc rien n'est caché sans script
 if(!calme&&'IntersectionObserver'in window){const o=new IntersectionObserver(l=>l.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vu');o.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
  $$('main h2,main .in>p,main .in>ul,main .in>ol,main .tb tbody tr,main .programme li,main figure,main .duo>div,main .souvenir>div,main .jeu .in').forEach(x=>{if(x.closest('.jeu')&&!x.matches('.jeu .in'))return;if(x.getBoundingClientRect().top<innerHeight)return;
-  x.classList.add('att');x.style.setProperty('--d',Math.min(5,[...x.parentNode.children].indexOf(x))*60+'ms');o.observe(x)})}}
+  x.classList.add('att');x.style.setProperty('--d',Math.min(5,[...x.parentNode.children].indexOf(x))*60+'ms');o.observe(x)})}
+// Affiches : changer la langue des six images, sans quitter la page
+$$('.langues button').forEach(b=>b.onclick=()=>{$$('.langues button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ $$('.aff article img').forEach((m,k)=>setTimeout(()=>{m.classList.add('change');const u=m.getAttribute('src').replace(/-(fr|en|es)\.webp/,'-'+b.dataset.l+'.webp'),p=new Image;p.onload=p.onerror=()=>setTimeout(()=>{m.src=u;m.classList.remove('change')},calme?0:200);p.src=u},calme?0:k*90))});
+}

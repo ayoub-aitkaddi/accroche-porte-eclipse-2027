@@ -5,8 +5,9 @@ AddType font/woff2 .woff2
 AddType image/webp .webp
 <IfModule mod_rewrite.c>
 RewriteEngine On
-RewriteCond %{HTTP_HOST} ^www\.eclipsorama\.com$ [NC]
-RewriteRule ^ http://eclipsorama.com%{REQUEST_URI} [R=301,L]
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://eclipsorama.com%{REQUEST_URI} [R=301,L]
 </IfModule>
 <IfModule mod_headers.c>
 Header set X-Content-Type-Options "nosniff"
