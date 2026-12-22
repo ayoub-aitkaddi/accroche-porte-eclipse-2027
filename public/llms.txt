@@ -1,0 +1,15 @@
+# Eclipsorama
+
+> Local times and duration of the total solar eclipse of 2 August 2027 in six cities, in French, English and Spanish. Morocco uses GMT since 20 September 2026.
+
+## Cities
+- [Tangier](https://eclipsorama.com/en/tangier/): totality 08:44:44 to 08:49:35 local time (UTC+0), 4 min 52 s
+- [Tetouan](https://eclipsorama.com/en/tetouan/): totality 08:45:11 to 08:50:02 local time (UTC+0), 4 min 52 s
+- [Tarifa](https://eclipsorama.com/en/tarifa/): totality 10:45:09 to 10:49:48 local time (UTC+2), 4 min 40 s
+- [Cadiz](https://eclipsorama.com/en/cadiz/): totality 10:45:25 to 10:48:20 local time (UTC+2), 2 min 56 s
+- [Malaga](https://eclipsorama.com/en/malaga/): totality 10:48:09 to 10:50:04 local time (UTC+2), 1 min 56 s
+- [Luxor](https://eclipsorama.com/en/luxor/): totality 13:02:06 to 13:08:28 local time (UTC+3), 6 min 23 s
+
+## Guides
+- [Pinhole card](https://eclipsorama.com/en/pinhole-card/)
+- [Hotel kit, prototype](https://eclipsorama.com/en/hotels/)

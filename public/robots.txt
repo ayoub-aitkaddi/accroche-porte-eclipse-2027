@@ -1,0 +1,5 @@
+# Tous les robots sont bienvenus, y compris ceux des assistants IA.
+User-agent: *
+Allow: /
+
+Sitemap: https://eclipsorama.com/sitemap.xml
