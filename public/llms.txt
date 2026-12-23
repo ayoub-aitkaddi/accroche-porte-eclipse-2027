@@ -12,6 +12,7 @@
 
 ## Guides
 - [All guides](https://eclipsorama.com/en/guides/)
+- [Blog, newest first](https://eclipsorama.com/en/blog/) ([RSS](https://eclipsorama.com/en/blog/rss.xml))
 - [Pinhole card](https://eclipsorama.com/en/pinhole-card/)
 - [Hotel kit, prototype](https://eclipsorama.com/en/hotels/)
 - [Tangier or Tarifa: which side of the Strait for the eclipse?](https://eclipsorama.com/en/tangier-or-tarifa-eclipse-2027/)
@@ -21,6 +22,10 @@
 - [Why Morocco’s time changed (and why it matters for the eclipse)](https://eclipsorama.com/en/morocco-time-eclipse-2027/)
 - [Watching the eclipse from the Tarifa–Tangier ferry: a good idea?](https://eclipsorama.com/en/tarifa-tangier-ferry-eclipse-2027/)
 - [Photographing the eclipse with a phone without harming your eyes or your camera](https://eclipsorama.com/en/photograph-eclipse-2027-phone/)
+- [Luxor or Andalusia: more totality or less heat?](https://eclipsorama.com/en/luxor-or-andalusia-eclipse-2027/)
+- [ISO 12312-2 eclipse glasses: how to buy and check yours](https://eclipsorama.com/en/eclipse-glasses-iso-12312-2/)
+- [Tarifa, Cadiz or Malaga: which city should you choose?](https://eclipsorama.com/en/tarifa-cadiz-or-malaga-eclipse-2027/)
+- [Getting to Tarifa or Cadiz without a car for the 2027 eclipse](https://eclipsorama.com/en/tarifa-cadiz-without-a-car-eclipse-2027/)
 - [Free 2027 eclipse countdown for your website](https://eclipsorama.com/en/eclipse-2027-countdown-widget/)
 
 ## Shop
