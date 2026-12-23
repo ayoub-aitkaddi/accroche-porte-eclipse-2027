@@ -11,6 +11,7 @@
 - [Luxor](https://eclipsorama.com/en/luxor/): totality 13:02:06 to 13:08:28 local time (UTC+3), 6 min 23 s
 
 ## Guides
+- [All guides](https://eclipsorama.com/en/guides/)
 - [Pinhole card](https://eclipsorama.com/en/pinhole-card/)
 - [Hotel kit, prototype](https://eclipsorama.com/en/hotels/)
 - [Tangier or Tarifa: which side of the Strait for the eclipse?](https://eclipsorama.com/en/tangier-or-tarifa-eclipse-2027/)

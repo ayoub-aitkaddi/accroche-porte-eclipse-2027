@@ -8,7 +8,7 @@ html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--fond);color:var(--creme);font:clamp(19px,1.5vw,22px)/1.45 "IM Fell English","Times New Roman","Noto Serif",serif;overflow-x:clip}
 a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}a:hover{color:var(--clair)}
 :focus-visible{outline:3px solid var(--clair);outline-offset:4px}
-img{max-width:100%}
+img{max-width:100%;height:auto}
 .cache{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .band{padding:clamp(28px,3.7vw,54px) max(5vw,16px)}.in{max-width:1120px;margin:auto}.txt>*,.txt p,.txt ul{max-width:64ch}
 p{margin:0 0 1em;max-width:64ch}strong{font-weight:400;color:var(--clair)}
@@ -64,6 +64,12 @@ tbody tr:nth-child(odd){background:var(--fond-sombre)}td b,.f td{color:var(--cla
 .programme{list-style:none;margin:0 auto;padding:0;text-align:center}.programme li{margin:0;padding:.35em 0;font-size:clamp(21px,2.2vw,30px);line-height:1.25}
 .programme li:nth-child(even){font-style:italic;color:var(--clair)}.programme li:nth-child(3n+1){font-size:clamp(23px,2.7vw,37px)}
 .programme a{text-decoration:none}.programme a:hover{text-decoration:underline}
+
+/* Page Guides : quatre besoins, quatre phases de l'éclipse ; les filets imitent la gravure */
+.besoin{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,4vw,64px);align-items:start;padding-bottom:clamp(30px,4vw,56px)}.besoin+.besoin{padding-top:clamp(40px,5vw,68px);background:repeating-linear-gradient(var(--creme) 0 1px,transparent 1px 4px) top/100% 13px no-repeat}
+.besoin h2{margin:.35em 0 0}.phase{display:block;width:clamp(84px,11vw,138px);height:auto}
+.besoin ul{list-style:none;padding:0;margin:0}.besoin li{margin:0 0 1.5em}.besoin li a{font-family:var(--titre);font-size:clamp(21px,2vw,28px);line-height:1.2;color:var(--clair);text-decoration:none}.besoin li a:hover{text-decoration:underline}.besoin li p{margin:.3em 0 0}
+@media(max-width:760px){.besoin{grid-template-columns:1fr}.besoin>div{display:flex;align-items:center;gap:18px}.besoin h2{margin:0}.phase{flex:none;width:72px}}
 
 /* Affiches collées au mur */
 .mur{background:var(--fond) url(/deco/mur-motif.svg) 0 0/392px 228px}

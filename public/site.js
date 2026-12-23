@@ -18,8 +18,8 @@ const draw=()=>{const d=D[$('city').value],u=$('time').value/10,i=Math.min(119,M
  $('sp').setAttribute('d',P.length?'M'+P.map(p=>p[0].toFixed(3)+' '+p[1].toFixed(3)).join('L')+'Z':'');$('soleil').style.left=`calc((100% - 48px) * ${u/120})`;const L=Math.pow(A,.6),mix=(a,b)=>Math.round(a+(b-a)*L);$('bg').setAttribute('fill',`rgb(${mix(7,28)},${mix(29,86)},${mix(29,82)})`);$('spots').setAttribute('fill','#f1e7c9');
  $('say').textContent=hh+' · '+nm(d)+' · '+(A==0?['totalité : les points s’éteignent, levez les yeux','totality: the dots go out, look up','totalidad: los puntos se apagan, mira hacia arriba'][li]:['Soleil caché à ','Sun covered: ','Sol cubierto al '][li]+Math.min(99,Math.round((1-A)*100))+' %')};
 const text=()=>{const v=$('city').value||0;$('city').innerHTML=D.map((d,i)=>`<option value="${i}">${nm(d)}</option>`).join('');$('city').value=v;};
-$('city').onchange=()=>{$('word').value=D[$('city').value].key;lay()};$('word').oninput=lay;$('time').oninput=draw;
+$('city').onchange=()=>{$('word').value=nm(D[$('city').value]).toUpperCase();lay()};$('word').oninput=lay;$('time').oninput=draw;
 addEventListener('resize',lay);
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const T=$('time'),fin=+T.value;let stop=0;['pointerdown','keydown','focusin'].forEach(x=>T.closest('.in').addEventListener(x,()=>stop=1));
  const o=new IntersectionObserver(([e])=>{if(!e.isIntersecting||stop)return;o.disconnect();let d;const m=x=>{d??=x;if(stop)return;const u=Math.min(1,(x-d)/5200);T.value=60+(fin-60)*(1-(1-u)**2);draw();u<1&&requestAnimationFrame(m)};requestAnimationFrame(m)},{threshold:.5});o.observe($('wall'))}
-text();$('city').value=document.body.dataset.v||0;$('word').value=D[$('city').value].key;lay();}
+text();$('city').value=document.body.dataset.v||0;$('word').value=nm(D[$('city').value]).toUpperCase();lay();}
