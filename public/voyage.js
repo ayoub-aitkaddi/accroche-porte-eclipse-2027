@@ -1,0 +1,1 @@
+document.querySelectorAll('a[data-s22]').forEach(a=>a.addEventListener('click',v=>{v.preventDefault();const f=document.createElement('iframe');f.src=a.href;f.title=a.dataset.titre;f.className='s22';f.setAttribute('sandbox','allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-forms');a.closest('p').replaceWith(f);f.focus()}))
