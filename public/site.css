@@ -53,6 +53,11 @@ select,#word,textarea{font:inherit;min-height:46px;border:1px solid var(--creme)
 @media(max-width:640px){.ctl{grid-template-columns:1fr 1fr}.ctl label:last-child{grid-column:1/-1}}
 
 .duree{display:block;height:4px;margin-top:3px;background:var(--ambre);width:calc(var(--p)*100%);transform-origin:left}
+/* Mon coin d’éclipse */
+.coin fieldset{border:0;padding:0;margin:1.6em 0 0;min-width:0}.coin legend{padding:0;margin-bottom:.5em;color:var(--clair)}.coin>.ctl{grid-template-columns:minmax(0,28em)}.coin fieldset .ctl{grid-template-columns:1fr 1fr 1.3fr}
+.coin input{font:inherit;min-height:46px;border:1px solid var(--creme);border-radius:0;padding:0 12px;background:var(--nuit-claire);color:var(--creme);box-sizing:border-box}.boutons{display:flex;flex-wrap:wrap;gap:12px 30px;margin-top:1.2em}#cres h3{margin:1.4em 0 .3em}
+.coin73 tr.pays{background:none}.coin73 tr.pays th{font-family:var(--titre);color:var(--clair);padding-top:1.1em;font-size:1.05em}.coin73 small{font-size:.78em;font-style:italic}.coin73 td{white-space:nowrap}
+@media(max-width:640px){.coin fieldset .ctl{grid-template-columns:1fr 1fr}.coin73 th,.coin73 td{padding:.45em .45em}.coin73 td{font-size:.88em;white-space:normal}.coin73 td:last-child{white-space:nowrap}.coin73 tbody th{font-size:.95em}}
 /* Tableaux */
 .tb{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:lining-nums tabular-nums}
 th,td{padding:.5em 1em;text-align:left;font-weight:400;vertical-align:top}thead th{font-style:italic;font-size:.88em}

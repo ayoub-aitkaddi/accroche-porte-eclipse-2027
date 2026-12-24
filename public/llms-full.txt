@@ -1,0 +1,96 @@
+# Eclipsorama: total solar eclipse of 2 August 2027, full reference
+
+> Local times for 73 cities, eye safety and time zones, in English. Short version: https://eclipsorama.com/llms.txt. Site in French, English and Spanish.
+
+- Event: solar eclipse of August 2, 2027 (Wikidata Q3577554, https://www.wikidata.org/wiki/Q3577554)
+- Open data (CC BY 4.0): https://eclipsorama.com/eclipse-2027-73-villes.json and https://eclipsorama.com/eclipse-2027-73-villes.csv, described at https://eclipsorama.com/en/guides/tools/open-data/
+- Calculator for any position: https://eclipsorama.com/en/guides/tools/my-eclipse-spot/
+- Checked: 2026-12-24 against IGN (Spain) and IMCCE (France) official tables, 6 seconds apart at most
+
+## Time zones on 2 August 2027
+- Morocco: GMT (UTC+0) since 20 September 2026 (decree 2.26.530, https://www.cg.gov.ma/fr/node/13036). Totality in Tangier starts at 08:44 local time, not 09:44 as in pages written before that date.
+- Mainland Spain, Ceuta, Melilla and Gibraltar: UTC+2.
+- Algeria and Tunisia: UTC+1. Libya: UTC+2. Egypt and Saudi Arabia: UTC+3.
+
+## Eye safety
+- Wear ISO 12312-2 eclipse glasses during all the partial phases. Take them off only when the Sun is completely hidden, and put them back on at the first flash.
+- Where the eclipse is partial, even at 99%, never look at the Sun without glasses.
+- A pinhole card projects the Sun's image: turn your back to the Sun and never look through the holes.
+
+## Cities with a total eclipse
+- Luxor (Egypt, UTC+3): total, totality 13:02:06 to 13:08:28 (6 min 23 s); partial phase 11:40:19 to 14:26:31; Sun 82° high — https://eclipsorama.com/en/guides/choose-your-city/luxor/
+- Sohag (Egypt, UTC+3): total, totality 12:58:48 to 13:05:09 (6 min 22 s); partial phase 11:37:16 to 14:23:28; Sun 81° high
+- Qena (Egypt, UTC+3): total, totality 13:01:36 to 13:07:47 (6 min 11 s); partial phase 11:39:54 to 14:25:50; Sun 81° high
+- Benghazi (Libya, UTC+2): total, totality 11:27:54 to 11:34:03 (6 min 09 s); partial phase 10:10:45 to 12:53:18; Sun 68° high
+- Asyut (Egypt, UTC+3): total, totality 12:56:55 to 13:03:01 (6 min 06 s); partial phase 11:35:32 to 14:21:30; Sun 81° high
+- Abha (Saudi Arabia, UTC+3): total, totality 13:34:16 to 13:40:20 (6 min 03 s); partial phase 12:13:11 to 14:53:49; Sun 71° high
+- Jeddah (Saudi Arabia, UTC+3): total, totality 13:22:24 to 13:28:22 (5 min 58 s); partial phase 12:00:30 to 14:43:49; Sun 76° high
+- Sfax (Tunisia, UTC+1): total, totality 10:08:49 to 10:14:28 (5 min 39 s); partial phase 08:56:26 to 11:31:47; Sun 56° high
+- Kerkennah Islands (Tunisia, UTC+1): total, totality 10:09:37 to 10:15:15 (5 min 38 s); partial phase 08:57:00 to 11:32:41; Sun 57° high
+- Edfu (Egypt, UTC+3): total, totality 13:04:09 to 13:09:41 (5 min 32 s); partial phase 11:41:39 to 14:28:13; Sun 82° high
+- Marsa Alam (Egypt, UTC+3): total, totality 13:08:04 to 13:13:33 (5 min 29 s); partial phase 11:45:55 to 14:31:09; Sun 81° high
+- Batna (Algeria, UTC+1): total, totality 10:01:07 to 10:06:23 (5 min 16 s); partial phase 08:51:04 to 11:22:12; Sun 51° high
+- Gafsa (Tunisia, UTC+1): total, totality 10:05:43 to 10:10:51 (5 min 09 s); partial phase 08:53:52 to 11:28:07; Sun 54° high
+- Oran (Algeria, UTC+1): total, totality 09:51:05 to 09:56:13 (5 min 08 s); partial phase 08:44:28 to 11:09:24; Sun 43° high
+- Mecca (Saudi Arabia, UTC+3): total, totality 13:24:14 to 13:29:20 (5 min 07 s); partial phase 12:02:08 to 14:44:50; Sun 75° high
+- Mostaganem (Algeria, UTC+1): total, totality 09:52:10 to 09:57:12 (5 min 02 s); partial phase 08:45:11 to 11:10:38; Sun 44° high
+- Tangier (Morocco, UTC+0): total, totality 08:44:44 to 08:49:35 (4 min 52 s); partial phase 07:40:40 to 10:00:24; Sun 38° high — https://eclipsorama.com/en/guides/choose-your-city/tangier/
+- Tetouan (Morocco, UTC+0): total, totality 08:45:11 to 08:50:02 (4 min 52 s); partial phase 07:40:50 to 10:01:09; Sun 38° high — https://eclipsorama.com/en/guides/choose-your-city/tetouan/
+- Ceuta (Spain, UTC+2): total, totality 10:45:21 to 10:50:09 (4 min 48 s); partial phase 09:41:00 to 12:01:14; Sun 38° high
+- Asilah (Morocco, UTC+0): total, totality 08:44:24 to 08:49:09 (4 min 44 s); partial phase 07:40:18 to 10:00:04; Sun 38° high
+- Tarifa (Spain, UTC+2): total, totality 10:45:09 to 10:49:48 (4 min 40 s); partial phase 09:40:56 to 12:00:44; Sun 38° high — https://eclipsorama.com/en/guides/choose-your-city/tarifa/
+- Melilla (Spain, UTC+2): total, totality 10:48:14 to 10:52:47 (4 min 33 s); partial phase 09:42:25 to 12:05:23; Sun 41° high
+- Gibraltar (Gibraltar, UTC+2): total, totality 10:45:34 to 10:50:01 (4 min 27 s); partial phase 09:41:07 to 12:01:09; Sun 38° high
+- Algeciras (Spain, UTC+2): total, totality 10:45:27 to 10:49:54 (4 min 27 s); partial phase 09:41:03 to 12:00:59; Sun 38° high
+- Al Hoceima (Morocco, UTC+0): total, totality 08:47:01 to 08:51:27 (4 min 26 s); partial phase 07:41:38 to 10:03:38; Sun 40° high
+- Djerba (Tunisia, UTC+1): total, totality 10:09:54 to 10:14:19 (4 min 24 s); partial phase 08:56:27 to 11:32:47; Sun 57° high
+- Larache (Morocco, UTC+0): total, totality 08:44:24 to 08:48:42 (4 min 18 s); partial phase 07:40:05 to 09:59:52; Sun 38° high
+- Nador (Morocco, UTC+0): total, totality 08:48:22 to 08:52:36 (4 min 14 s); partial phase 07:42:21 to 10:05:24; Sun 41° high
+- Chefchaouen (Morocco, UTC+0): total, totality 08:45:29 to 08:49:42 (4 min 13 s); partial phase 07:40:40 to 10:01:22; Sun 38° high
+- Gabes (Tunisia, UTC+1): total, totality 10:08:42 to 10:12:47 (4 min 05 s); partial phase 08:55:28 to 11:31:13; Sun 56° high
+- Conil de la Frontera (Spain, UTC+2): total, totality 10:44:59 to 10:49:01 (4 min 01 s); partial phase 09:40:43 to 11:59:56; Sun 38° high
+- Estepona (Spain, UTC+2): total, totality 10:46:19 to 10:49:57 (3 min 38 s); partial phase 09:41:26 to 12:01:28; Sun 39° high
+- Chiclana de la Frontera (Spain, UTC+2): total, totality 10:45:14 to 10:48:44 (3 min 29 s); partial phase 09:40:46 to 11:59:50; Sun 38° high
+- Setif (Algeria, UTC+1): total, totality 10:00:49 to 10:04:13 (3 min 24 s); partial phase 08:50:29 to 11:20:20; Sun 50° high
+- Marbella (Spain, UTC+2): total, totality 10:46:49 to 10:50:07 (3 min 18 s); partial phase 09:41:39 to 12:01:53; Sun 39° high
+- Fuengirola (Spain, UTC+2): total, totality 10:47:12 to 10:50:23 (3 min 11 s); partial phase 09:41:51 to 12:02:19; Sun 39° high
+- Tlemcen (Algeria, UTC+1): total, totality 09:50:59 to 09:54:09 (3 min 10 s); partial phase 08:43:32 to 11:08:22; Sun 43° high
+- Cadiz (Spain, UTC+2): total, totality 10:45:25 to 10:48:20 (2 min 56 s); partial phase 09:40:48 to 11:59:34; Sun 37° high — https://eclipsorama.com/en/guides/choose-your-city/cadiz/
+- Torremolinos (Spain, UTC+2): total, totality 10:47:36 to 10:50:19 (2 min 43 s); partial phase 09:41:59 to 12:02:30; Sun 39° high
+- Malaga (Spain, UTC+2): total, totality 10:48:09 to 10:50:04 (1 min 56 s); partial phase 09:42:09 to 12:02:36; Sun 39° high — https://eclipsorama.com/en/guides/choose-your-city/malaga/
+- Nerja (Spain, UTC+2): total, totality 10:48:54 to 10:50:36 (1 min 42 s); partial phase 09:42:30 to 12:03:31; Sun 40° high
+- Jerez de la Frontera (Spain, UTC+2): total, totality 10:46:16 to 10:47:57 (1 min 41 s); partial phase 09:40:57 to 11:59:51; Sun 38° high
+- Ronda (Spain, UTC+2): total, totality 10:47:35 to 10:48:52 (1 min 17 s); partial phase 09:41:37 to 12:01:24; Sun 39° high [near the edge of the path: allow a margin]
+- Oujda (Morocco, UTC+0): total, totality 08:51:15 to 08:52:12 (0 min 58 s); partial phase 07:42:58 to 10:07:19; Sun 42° high [near the edge of the path: allow a margin]
+
+## Cities with a partial eclipse
+- Almeria (Spain, UTC+2): partial, maximum 10:51:30, 99.9% of the Sun covered; partial phase 09:43:35 to 12:05:53; Sun 41° high [near the edge of the path: allow a margin]
+- Constantine (Algeria, UTC+1): partial, maximum 10:04:23, 99.9% of the Sun covered; partial phase 08:51:51 to 11:22:28; Sun 51° high [near the edge of the path: allow a margin]
+- Sousse (Tunisia, UTC+1): partial, maximum 10:11:06, 99.9% of the Sun covered; partial phase 08:56:30 to 11:30:32; Sun 56° high
+- Tripoli (Libya, UTC+2): partial, maximum 11:16:52, 99.9% of the Sun covered; partial phase 09:59:43 to 12:38:28; Sun 60° high [near the edge of the path: allow a margin]
+- Algiers (Algeria, UTC+1): partial, maximum 09:58:59, 99.8% of the Sun covered; partial phase 08:48:20 to 11:15:39; Sun 47° high
+- Aswan (Egypt, UTC+3): partial, maximum 13:08:26, 99.8% of the Sun covered; partial phase 11:42:51 to 14:29:50; Sun 83° high
+- Lampedusa (Italy, UTC+2): partial, maximum 11:14:38, 99.8% of the Sun covered; partial phase 09:59:01 to 12:34:36; Sun 58° high
+- Faro (Portugal, UTC+1): partial, maximum 09:45:17, 99.3% of the Sun covered; partial phase 08:40:06 to 10:56:59; Sun 36° high
+- Granada (Spain, UTC+2): partial, maximum 10:50:13, 99.2% of the Sun covered; partial phase 09:42:58 to 12:03:54; Sun 40° high
+- Rabat (Morocco, UTC+0): partial, maximum 08:45:21, 98.6% of the Sun covered; partial phase 07:39:06 to 09:58:41; Sun 37° high
+- Hurghada (Egypt, UTC+3): partial, maximum 13:05:08, 98.5% of the Sun covered; partial phase 11:41:06 to 14:25:25; Sun 80° high
+- Seville (Spain, UTC+2): partial, maximum 10:47:32, 98.4% of the Sun covered; partial phase 09:41:31 to 11:59:59; Sun 38° high
+- Fez (Morocco, UTC+0): partial, maximum 08:47:33, 98.3% of the Sun covered; partial phase 07:40:21 to 10:01:50; Sun 39° high
+- Casablanca (Morocco, UTC+0): partial, maximum 08:44:21, 97.1% of the Sun covered; partial phase 07:38:27 to 09:57:23; Sun 36° high
+- Tunis (Tunisia, UTC+1): partial, maximum 10:10:05, 97.1% of the Sun covered; partial phase 08:56:14 to 11:28:44; Sun 55° high
+- Cordoba (Spain, UTC+2): partial, maximum 10:49:04, 96.7% of the Sun covered; partial phase 09:42:39 to 12:01:49; Sun 39° high
+- Sharm el-Sheikh (Egypt, UTC+3): partial, maximum 13:05:07, 95.5% of the Sun covered; partial phase 11:41:36 to 14:24:53; Sun 79° high
+- Cairo (Egypt, UTC+3): partial, maximum 12:55:52, 94.8% of the Sun covered; partial phase 11:33:11 to 14:16:14; Sun 78° high
+- Alexandria (Egypt, UTC+3): partial, maximum 12:51:42, 93.3% of the Sun covered; partial phase 11:29:42 to 14:12:01; Sun 76° high
+- Lisbon (Portugal, UTC+1): partial, maximum 09:44:52, 92.5% of the Sun covered; partial phase 08:40:48 to 10:55:05; Sun 35° high
+- Palermo (Italy, UTC+2): partial, maximum 11:15:01, 89.5% of the Sun covered; partial phase 10:00:53 to 12:32:59; Sun 57° high
+- Marrakesh (Morocco, UTC+0): partial, maximum 08:43:17, 89.1% of the Sun covered; partial phase 07:37:39 to 09:56:20; Sun 36° high
+- Madrid (Spain, UTC+2): partial, maximum 10:51:15, 86.3% of the Sun covered; partial phase 09:45:29 to 12:02:45; Sun 40° high
+- Barcelona (Spain, UTC+2): partial, maximum 10:58:32, 81.6% of the Sun covered; partial phase 09:50:54 to 12:11:16; Sun 45° high
+- Rome (Italy, UTC+2): partial, maximum 11:12:47, 74.5% of the Sun covered; partial phase 10:02:13 to 12:26:49; Sun 54° high
+- Marseille (France, UTC+2): partial, maximum 11:02:59, 72.7% of the Sun covered; partial phase 09:55:45 to 12:14:32; Sun 47° high
+- Lyon (France, UTC+2): partial, maximum 11:02:53, 62.7% of the Sun covered; partial phase 09:58:14 to 12:11:20; Sun 46° high
+- Paris (France, UTC+2): partial, maximum 11:01:14, 51.3% of the Sun covered; partial phase 10:00:43 to 12:05:02; Sun 43° high
+- London (United Kingdom, UTC+1): partial, maximum 10:00:09, 41.9% of the Sun covered; partial phase 09:03:37 to 10:59:30; Sun 40° high
+

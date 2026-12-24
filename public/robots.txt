@@ -1,5 +1,24 @@
-# Tous les robots sont bienvenus, y compris ceux des assistants IA.
+# Tous les robots sont bienvenus, y compris ceux des moteurs de recherche et des assistants IA.
 User-agent: *
 Allow: /
 
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
 Sitemap: https://eclipsorama.com/sitemap.xml
+# Résumés pour les assistants : https://eclipsorama.com/llms.txt et https://eclipsorama.com/llms-full.txt

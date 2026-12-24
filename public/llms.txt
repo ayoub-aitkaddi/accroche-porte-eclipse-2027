@@ -2,7 +2,9 @@
 
 > Local times and duration of the total solar eclipse of 2 August 2027 in six cities, in French, English and Spanish. Morocco uses GMT since 20 September 2026.
 
-The [guide](https://eclipsorama.com/en/guides/) is kept up to date, in five chapters. The [blog](https://eclipsorama.com/en/blog/) has dated news ([RSS](https://eclipsorama.com/en/blog/rss.xml)).
+Full version, with 73 cities: https://eclipsorama.com/llms-full.txt
+
+The [guide](https://eclipsorama.com/en/guides/) is kept up to date, in six chapters. The [blog](https://eclipsorama.com/en/blog/) has dated news ([RSS](https://eclipsorama.com/en/blog/rss.xml)).
 
 ## Guide 1: Choose your city
 - [Chapter contents](https://eclipsorama.com/en/guides/choose-your-city/)
@@ -43,12 +45,20 @@ The [guide](https://eclipsorama.com/en/guides/) is kept up to date, in five chap
 
 ## Guide 5: Tools
 - [Chapter contents](https://eclipsorama.com/en/guides/tools/)
+- [My eclipse spot](https://eclipsorama.com/en/guides/tools/my-eclipse-spot/)
 - [The eclipse in your calendar and on paper](https://eclipsorama.com/en/guides/tools/calendar-and-printable-sheet/)
 - [Free 2027 eclipse countdown for your website](https://eclipsorama.com/en/guides/tools/eclipse-2027-countdown-widget/)
 - [Eclipse times as open data](https://eclipsorama.com/en/guides/tools/open-data/)
 
+## Guide 6: Understanding eclipses
+- [Chapter contents](https://eclipsorama.com/en/guides/understanding-eclipses/)
+- [How a solar eclipse works](https://eclipsorama.com/en/guides/understanding-eclipses/how-a-solar-eclipse-works/)
+- [Tangier and Luxor: eclipse times, page by page](https://eclipsorama.com/en/guides/understanding-eclipses/morocco-egypt-time-errors-eclipse-2027/)
+- [Upcoming total and annular solar eclipses, 2027 to 2081](https://eclipsorama.com/en/guides/understanding-eclipses/next-solar-eclipses-france-spain-morocco-egypt/)
+
 ## Blog
 - 2026-12-24: [Why Eclipsorama](https://eclipsorama.com/en/blog/why-eclipsorama/)
+- 2026-12-24: [Morocco moved to GMT: why so many pages still get the eclipse time wrong by an hour](https://eclipsorama.com/en/blog/morocco-gmt-eclipse-one-hour-error/)
 
 ## Shop
 - [Posters, sold on Etsy, shipped to the US only](https://eclipsorama.com/en/posters/)
