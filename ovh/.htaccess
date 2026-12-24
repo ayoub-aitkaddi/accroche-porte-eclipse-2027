@@ -7,6 +7,9 @@ AddType image/webp .webp
 # pour que chaque ancienne adresse (avec ou sans www, http ou https) arrive en une seule redirection.
 <IfModule mod_rewrite.c>
 RewriteEngine On
+RewriteRule ^guides/y-aller-et-se-loger(/(index\.html)?)?$ https://eclipsorama.com/preparer-mon-voyage/ [R=301,L]
+RewriteRule ^en/guides/getting-there-and-staying(/(index\.html)?)?$ https://eclipsorama.com/en/plan-your-trip/ [R=301,L]
+RewriteRule ^es/guias/llegar-y-alojarse(/(index\.html)?)?$ https://eclipsorama.com/es/preparar-mi-viaje/ [R=301,L]
 RewriteRule ^tanger(/(index\.html)?)?$ https://eclipsorama.com/guides/choisir-sa-ville/tanger/ [R=301,L]
 RewriteRule ^tetouan(/(index\.html)?)?$ https://eclipsorama.com/guides/choisir-sa-ville/tetouan/ [R=301,L]
 RewriteRule ^tarifa(/(index\.html)?)?$ https://eclipsorama.com/guides/choisir-sa-ville/tarifa/ [R=301,L]
