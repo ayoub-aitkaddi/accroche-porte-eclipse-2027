@@ -109,7 +109,7 @@ Header always set X-Frame-Options "SAMEORIGIN"
 Header always set Content-Security-Policy "frame-ancestors 'self'; object-src 'none'; base-uri 'self'"
 Header always set Permissions-Policy "camera=(), microphone=(), payment=(), usb=(), geolocation=(self)"
 # Le compte à rebours est fait pour être intégré par d'autres sites
-<If "%{REQUEST_URI} =~ m#^/widget\.html#">
+<If "%{REQUEST_URI} =~ m#^/widget(-lieu)?\.html#">
 Header always unset X-Frame-Options
 Header always set Content-Security-Policy "frame-ancestors *; object-src 'none'; base-uri 'self'"
 </If>
