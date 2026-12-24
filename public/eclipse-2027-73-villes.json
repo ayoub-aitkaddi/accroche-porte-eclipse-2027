@@ -546,7 +546,7 @@
    "sun_azimuth_deg": 98.7,
    "method": "NASA GSFC Besselian elements, delta T 69.2 s",
    "near_path_edge": true,
-   "note": "Near the northern edge of the path. IGN gives magnitude 1.00 with no totality; IMCCE, with the lunar limb profile, gives about 26 s of totality."
+   "note": "Near the northern edge of the path. IGN gives magnitude 1.00 with no totality; IMCCE gives about 26 s of totality."
   },
   {
    "city": "Madrid",
@@ -1190,7 +1190,7 @@
    "sun_azimuth_deg": 112.8,
    "method": "NASA GSFC Besselian elements, delta T 69.2 s",
    "near_path_edge": true,
-   "note": "Near the edge of the path. This calculation gives magnitude 0.999 with no totality; IMCCE, with the lunar limb profile, gives about 30 s of totality."
+   "note": "Near the edge of the path. This calculation gives magnitude 0.999 with no totality; IMCCE gives about 30 s of totality."
   },
   {
    "city": "Asyut",

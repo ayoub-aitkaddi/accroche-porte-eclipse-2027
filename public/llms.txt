@@ -56,6 +56,15 @@ The [guide](https://eclipsorama.com/en/guides/) is kept up to date, in six chapt
 - [Tangier and Luxor: eclipse times, page by page](https://eclipsorama.com/en/guides/understanding-eclipses/morocco-egypt-time-errors-eclipse-2027/)
 - [Upcoming total and annular solar eclipses, 2027 to 2081](https://eclipsorama.com/en/guides/understanding-eclipses/next-solar-eclipses-france-spain-morocco-egypt/)
 
+## Plan your trip
+- [Seven steps, from choosing a city to eclipse day](https://eclipsorama.com/en/plan-your-trip/)
+- [Where to stay in Tangier](https://eclipsorama.com/en/plan-your-trip/where-to-stay-in-tangier/): clear view east at 08:44:44 local time, nearby towns inside totality
+- [Where to stay in Tetouan](https://eclipsorama.com/en/plan-your-trip/where-to-stay-in-tetouan/): clear view east at 08:45:11 local time, nearby towns inside totality
+- [Where to stay in Tarifa](https://eclipsorama.com/en/plan-your-trip/where-to-stay-in-tarifa/): clear view east at 10:45:09 local time, nearby towns inside totality
+- [Where to stay in Cadiz](https://eclipsorama.com/en/plan-your-trip/where-to-stay-in-cadiz/): clear view east at 10:45:25 local time, nearby towns inside totality
+- [Where to stay in Malaga](https://eclipsorama.com/en/plan-your-trip/where-to-stay-in-malaga/): clear view east at 10:48:09 local time, nearby towns inside totality
+- [Where to stay in Luxor](https://eclipsorama.com/en/plan-your-trip/where-to-stay-in-luxor/): clear view overhead at 13:02:06 local time, nearby towns inside totality
+
 ## Blog
 - 2026-12-24: [Why Eclipsorama](https://eclipsorama.com/en/blog/why-eclipsorama/)
 - 2026-12-24: [Morocco moved to GMT: why so many pages still get the eclipse time wrong by an hour](https://eclipsorama.com/en/blog/morocco-gmt-eclipse-one-hour-error/)

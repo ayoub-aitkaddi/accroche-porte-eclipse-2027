@@ -21,7 +21,7 @@ Nerja,Nerja,Nerja,ES,36.746,-3.8765,2,total,09:42:30,10:48:54,10:49:44,10:50:36,
 Seville,Séville,Sevilla,ES,37.3891,-5.9845,2,partial,09:41:31,,10:47:32,,11:59:59,0,0.9788,98.4,37.7,96.1,"NASA GSFC Besselian elements, delta T 69.2 s",false,
 Granada,Grenade,Granada,ES,37.1773,-3.5986,2,partial,09:42:58,,10:50:13,,12:03:54,0,0.9878,99.2,40.2,98.0,"NASA GSFC Besselian elements, delta T 69.2 s",false,
 Cordoba,Cordoue,Córdoba,ES,37.8882,-4.7794,2,partial,09:42:39,,10:49:04,,12:01:49,0,0.9632,96.7,38.9,97.5,"NASA GSFC Besselian elements, delta T 69.2 s",false,
-Almeria,Almería,Almería,ES,36.834,-2.4637,2,partial,09:43:35,,10:51:30,,12:05:53,0,0.9996,99.9,41.4,98.7,"NASA GSFC Besselian elements, delta T 69.2 s",true,"Near the northern edge of the path. IGN gives magnitude 1.00 with no totality; IMCCE, with the lunar limb profile, gives about 26 s of totality."
+Almeria,Almería,Almería,ES,36.834,-2.4637,2,partial,09:43:35,,10:51:30,,12:05:53,0,0.9996,99.9,41.4,98.7,"NASA GSFC Besselian elements, delta T 69.2 s",true,Near the northern edge of the path. IGN gives magnitude 1.00 with no totality; IMCCE gives about 26 s of totality.
 Madrid,Madrid,Madrid,ES,40.4168,-3.7038,2,partial,09:45:29,,10:51:15,,12:02:45,0,0.8793,86.3,39.8,100.8,"NASA GSFC Besselian elements, delta T 69.2 s",false,
 Barcelona,Barcelone,Barcelona,ES,41.3874,2.1686,2,partial,09:50:54,,10:58:32,,12:11:16,0,0.8424,81.6,45.1,108.0,"NASA GSFC Besselian elements, delta T 69.2 s",false,
 Chefchaouen,Chefchaouen,Chauen,MA,35.1688,-5.2636,0,total,07:40:40,08:45:29,08:47:35,08:49:42,10:01:22,253,1.0177,100.0,38.5,94.8,"NASA GSFC Besselian elements, delta T 69.2 s",false,
@@ -49,7 +49,7 @@ Djerba,Djerba,Yerba,TN,33.8076,10.8451,1,total,08:56:27,10:09:54,10:12:06,10:14:
 Sousse,Sousse,Susa,TN,35.8256,10.6369,1,partial,08:56:30,,10:11:06,,11:30:32,0,0.9967,99.9,55.6,112.8,"NASA GSFC Besselian elements, delta T 69.2 s",false,
 Tunis,Tunis,Túnez,TN,36.8065,10.1815,1,partial,08:56:14,,10:10:05,,11:28:44,0,0.9666,97.1,54.7,113.4,"NASA GSFC Besselian elements, delta T 69.2 s",false,
 Benghazi,Benghazi,Bengasi,LY,32.1194,20.0868,2,total,10:10:45,11:27:54,11:30:59,11:34:03,12:53:18,369,1.0382,100.0,67.8,125.8,"NASA GSFC Besselian elements, delta T 69.2 s",false,
-Tripoli,Tripoli,Trípoli,LY,32.8872,13.1913,2,partial,09:59:43,,11:16:52,,12:38:28,0,0.9994,99.9,59.8,112.8,"NASA GSFC Besselian elements, delta T 69.2 s",true,"Near the edge of the path. This calculation gives magnitude 0.999 with no totality; IMCCE, with the lunar limb profile, gives about 30 s of totality."
+Tripoli,Tripoli,Trípoli,LY,32.8872,13.1913,2,partial,09:59:43,,11:16:52,,12:38:28,0,0.9994,99.9,59.8,112.8,"NASA GSFC Besselian elements, delta T 69.2 s",true,Near the edge of the path. This calculation gives magnitude 0.999 with no totality; IMCCE gives about 30 s of totality.
 Asyut,Assiout,Asiut,EG,27.1809,31.1837,3,total,11:35:32,12:56:55,12:59:58,13:03:01,14:21:30,366,1.0282,100.0,80.6,177.7,"NASA GSFC Besselian elements, delta T 69.2 s",false,
 Sohag,Sohag,Sohag,EG,26.5569,31.6948,3,total,11:37:16,12:58:48,13:01:59,13:05:09,14:23:28,382,1.0368,100.0,81.2,183.8,"NASA GSFC Besselian elements, delta T 69.2 s",false,
 Qena,Qena,Qena,EG,26.1551,32.716,3,total,11:39:54,13:01:36,13:04:42,13:07:47,14:25:50,371,1.0299,100.0,81.3,194.8,"NASA GSFC Besselian elements, delta T 69.2 s",false,

@@ -60,7 +60,7 @@ select,#word,textarea{font:inherit;min-height:46px;border:1px solid var(--creme)
 @media(max-width:640px){.coin fieldset .ctl{grid-template-columns:1fr 1fr}.coin73 th,.coin73 td{padding:.45em .45em}.coin73 td{font-size:.88em;white-space:normal}.coin73 td:last-child{white-space:nowrap}.coin73 tbody th{font-size:.95em}}
 /* Tableaux */
 .tb{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:lining-nums tabular-nums}
-th,td{padding:.5em 1em;text-align:left;font-weight:400;vertical-align:top}thead th{font-style:italic;font-size:.88em}
+th,td{padding:.5em 1em;text-align:left;font-weight:400;vertical-align:top}@media(max-width:640px){.tb:not(.villes):not(.coin73) th,.tb:not(.villes):not(.coin73) td{padding:.45em .55em}}thead th{font-style:italic;font-size:.88em}
 tbody tr:nth-child(odd){background:var(--fond-sombre)}td b,.f td{color:var(--clair);font-weight:400}.n{margin-top:1.3em}.villes td:nth-child(n+3),.tb:not(.villes) td{font-family:var(--titre);letter-spacing:.02em}
 @media(max-width:640px){.villes thead{display:none}.villes tr{display:grid;grid-template-columns:1fr auto;padding:.55em .8em}.villes th,.villes td{padding:0}.villes th{font-family:var(--titre);font-size:1.25em}.villes td{font-size:.92em}.villes td:nth-child(2){grid-column:1;grid-row:2;font-style:italic}.villes td:nth-child(3){grid-column:2;grid-row:1;font-size:1.25em;color:var(--clair)}.villes td:nth-child(4){display:none}.villes td:nth-child(5){grid-column:2;grid-row:2;text-align:right}}
 
@@ -145,6 +145,13 @@ figure.att{rotate:-5deg;scale:1.05}figure.att.vu{rotate:0deg;scale:1;transition:
 
 /* Fiche à imprimer : seule sur la page */
 @media print{body:has(.fiche){background:#fff}body:has(.fiche)>:not(main),body:has(.fiche) main>:not(#fiche),#fiche h2,.ecran{display:none!important}#fiche .band{padding:0;background:none}#fiche *{color:#000!important;background:none!important;border-color:#000!important}#fiche .tb{overflow:visible}#fiche th,#fiche td{padding:.35em .5em;border-bottom:1px solid #000}}
+/* Préparer mon voyage : liens rémunérés signalés, carte Stay22 chargée au clic */
+.remu{display:inline-block;font-size:.72em;letter-spacing:.04em;text-transform:uppercase;border:1px solid currentColor;border-radius:3px;padding:0 .4em;margin-left:.3em;vertical-align:.12em;opacity:.85}
+.remu-note{font-size:.88em;font-style:italic;max-width:70ch}
+.payes{list-style:none;padding:0;margin:1em 0 0}.payes li{margin:0 0 1em}.payes a{font-family:var(--titre);font-size:clamp(20px,1.8vw,24px);color:var(--clair)}
+iframe.s22{display:block;width:100%;height:min(560px,80vh);border:0;border-radius:8px;background:var(--nuit-claire);margin:1em 0}
+#ville,#dates,#loger,#deplacer,#connecte,#sante,#jour{scroll-margin-top:70px}
+@media(max-width:640px){.barre .ln{font-size:clamp(13px,calc((100vw - 66px)/22.5),16px);column-gap:6px}} /* six liens sur une ligne, même en espagnol */
 
 /* En-têtes illustrés */
 .simple.nuit{background:var(--nuit);padding-bottom:clamp(28px,4vw,56px)}.simple.nuit.pano{padding-bottom:0}
