@@ -171,6 +171,119 @@ iframe.s22{display:block;width:100%;height:min(560px,80vh);border:0;border-radiu
 .une+.band{padding-top:0}
 @media(max-width:760px){.une .in{grid-template-columns:1fr}.une .phase{display:none}}
 
+/* Structure v2 : menu par intention, cartes de destination, boutique, parcours vers la réservation */
+.barre{gap:0 clamp(14px,2vw,26px)}.barre .ln{align-items:center}
+.sm{position:relative;display:inline-flex;align-items:center}
+.sous{display:none;position:absolute;top:100%;left:-20px;z-index:9;min-width:300px;padding:14px 22px 18px;background:var(--nuit);border-top:2px solid var(--ambre);box-shadow:0 16px 30px rgba(0,0,0,.45);font-size:16px;line-height:1.3}
+.sm.droite .sous{left:auto;right:-20px}
+.sous a{display:flex;min-height:34px;padding:.15em 0}.sous a::after{display:none}.sous a:hover{color:var(--clair);text-decoration:underline}
+.sous small{margin-left:auto;padding-left:14px;font-size:.82em;opacity:.75;font-style:italic}
+.sous b{display:block;margin:.9em 0 .25em;font:normal 12px/1.2 system-ui,sans-serif;letter-spacing:.09em;text-transform:uppercase;opacity:.7}
+.sous b:first-child{margin-top:0}
+.sous .g{display:grid;grid-template-columns:1fr 1fr;column-gap:26px}
+.sm:hover .sous,.sm:focus-within .sous{display:block}
+.barre a.bout{border:1.5px solid var(--ambre);border-radius:999px;padding:0 16px;min-height:36px;color:var(--clair)}
+.barre a.bout::after{display:none}.barre a.bout:hover,.barre a.bout[aria-current]{background:var(--ambre);color:var(--nuit)}
+@media(max-width:640px){.sous{display:none!important}.barre a.bout{padding:0 9px;min-height:32px}}
+
+.bandeau-yeux{background:var(--nuit-claire);padding-block:22px}
+.oeil{display:flex;gap:22px;align-items:center}.oeil p{margin:0;max-width:none}.oeil svg{flex:none}
+@media(max-width:640px){.oeil{flex-direction:column;align-items:flex-start;gap:10px}}
+
+.trois{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px)}
+.trois>div{border-top:1px solid rgba(241,231,201,.45);padding-top:18px}
+.trois h3{margin:0 0 .4em;font-size:clamp(24px,2.3vw,32px)}.trois h3 a{text-decoration:none}.trois h3 a:hover{text-decoration:underline}
+.trois ul{list-style:none;padding:0;margin:0}.trois li{margin:.35em 0}
+@media(max-width:760px){.trois{grid-template-columns:1fr}}
+
+.nouv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px)}
+.nouv article{border-top:1px solid rgba(241,231,201,.45);padding-top:14px}
+.nouv .quand{font-style:italic;opacity:.85;margin:0}.nouv h3{margin:.3em 0 .4em;font-size:clamp(21px,1.9vw,25px)}.nouv h3 a{text-decoration:none}.nouv h3 a:hover{text-decoration:underline}
+@media(max-width:760px){.nouv{grid-template-columns:1fr}}
+
+/* Cartes de destination : la gravure de la ville, l'essentiel, deux portes (la ville, dormir) */
+.dest{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.6vw,36px)}
+.carte-v{background:var(--nuit);display:flex;flex-direction:column;box-shadow:7px 9px 0 rgba(7,29,29,.55)}
+.carte-v .vis{display:block;overflow:hidden;aspect-ratio:5/4}
+.carte-v .vis img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0;transition:transform .35s}
+.carte-v:hover .vis img{transform:scale(1.04)}
+.carte-v>div{padding:14px 18px 18px;display:flex;flex-direction:column;flex:1}
+.carte-v .pays{margin:0;font:normal 12px/1.2 system-ui,sans-serif;letter-spacing:.09em;text-transform:uppercase;opacity:.7}
+.carte-v h3{margin:.15em 0 .1em;font-size:clamp(26px,2.4vw,34px);color:var(--creme)}.carte-v h3 a{text-decoration:none}.carte-v h3 a:hover{color:var(--clair)}
+.carte-v .chiffres{margin:0 0 .5em;font-style:italic}.carte-v .chiffres b{font-family:var(--titre);font-style:normal;font-weight:400;color:var(--clair);font-size:1.15em}
+.carte-v p{font-size:.92em}
+.carte-v .act{margin:auto 0 0;display:flex;flex-wrap:wrap;gap:8px 18px;padding-top:6px}
+.carte-v .act a{font-family:var(--titre);color:var(--clair);text-decoration:none;font-size:1.02em}
+.carte-v .act a::after{content:" →"}.carte-v .act a:hover{text-decoration:underline}
+.compact .dest{grid-template-columns:repeat(5,minmax(0,1fr));gap:18px}
+.compact .carte-v p:not(.pays):not(.chiffres):not(.act){display:none}
+.compact .carte-v h3{font-size:clamp(22px,1.9vw,27px)}.compact .carte-v .act{flex-direction:column;gap:2px}
+@media(max-width:1000px){.dest{grid-template-columns:1fr 1fr}.compact .dest{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.dest{grid-template-columns:1fr}.compact .dest{grid-template-columns:1fr 1fr}.carte-v .vis{aspect-ratio:16/10}}
+
+/* Page ville : en bref, actions, ancres */
+.bref{display:flex;flex-wrap:wrap;gap:12px 40px;margin:0 0 .4em;padding:0;list-style:none;font-size:.9em}
+.bref li{margin:0}.bref b{display:block;font-family:var(--titre);font-weight:400;font-size:clamp(24px,2.4vw,32px);color:var(--clair);line-height:1.15}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 30px;margin:.4em 0 1.2em;max-width:none}
+.cta .second{font-style:italic}
+header.simple .in>.rebours{margin:.2em 0}
+.ancres{position:sticky;top:56px;z-index:4;background:var(--nuit-claire);padding:0 max(5vw,16px);font-size:16px;box-shadow:0 6px 14px rgba(0,0,0,.2)}
+.ancres .in{display:flex;flex-wrap:wrap;gap:0 24px;justify-content:flex-start}
+.ancres a{min-height:42px;text-decoration:none}.ancres a:hover{color:var(--clair);text-decoration:underline}
+@media(max-width:640px){.ancres{position:static;font-size:15px}.ancres .in{gap:0 16px}}
+section[id]{scroll-margin-top:110px}
+.garde{margin-top:1em;max-width:none;font-style:italic}
+.carte-loge{display:grid;grid-template-columns:minmax(0,2fr) auto;gap:14px 32px;align-items:center;margin:1.4em 0 1em;padding:20px 24px;background:var(--nuit);border-left:4px solid var(--ambre)}
+.carte-loge h3{margin:0 0 .3em;font-size:clamp(24px,2.3vw,30px)}.carte-loge h3 a{text-decoration:none}
+.carte-loge p{margin:0}
+@media(max-width:760px){.carte-loge{grid-template-columns:1fr}}
+.alire{max-width:none}
+
+/* Façons d'acheter une affiche */
+.achats{list-style:none;padding:0;margin:0 0 1.2em}
+.achats li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px;margin:0;padding:.45em 0;border-bottom:1px dotted rgba(241,231,201,.4)}
+.achats a{font-family:var(--titre);color:var(--clair);text-decoration:none}.achats a:hover{text-decoration:underline}
+.achats span{font-style:italic;font-size:.9em}
+.ailleurs{font-size:.92em;font-style:italic}
+
+/* Rayon de la boutique : cartes produits */
+.offres{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:clamp(20px,3vw,40px);margin-top:1.2em}
+.offre{background:var(--nuit);display:flex;flex-direction:column;box-shadow:7px 9px 0 rgba(7,29,29,.55)}
+.offre .vis{display:block;background:var(--fond)}.offre .vis img{display:block;width:100%;height:auto;transition:transform .3s}
+.offre:hover .vis img{transform:scale(1.02)}
+.offre>div{padding:14px 20px 20px;display:flex;flex-direction:column;flex:1}
+.offre h3{margin:0 0 .2em;color:var(--creme);font-size:clamp(21px,1.9vw,26px)}.offre h3 a{text-decoration:none}.offre h3 a:hover{color:var(--clair)}
+.offre .prix{font-family:var(--titre);color:var(--clair);font-size:1.3em;margin:0 0 .4em}
+.offre p{font-size:.92em}
+.offre .etsy{display:inline-block;margin-top:auto;padding:.35em 1em;border:1.5px solid var(--ambre);border-radius:999px;color:var(--clair);text-decoration:none;font-family:var(--titre)}
+.offre .etsy:hover{background:var(--ambre);color:var(--nuit)}
+.offre>div>p:last-child{margin:auto 0 0;padding-top:.4em}
+.mur .offre{transform:rotate(-.6deg)}.mur .offre:nth-child(even){transform:rotate(.7deg)}
+.rayon.seul .offres{grid-template-columns:1fr}
+.rayon.seul .offre{flex-direction:row;align-items:center}.rayon.seul .offre .vis{flex:0 0 46%}
+@media(max-width:760px){.rayon.seul .offre{flex-direction:column}.rayon.seul .offre .vis{flex:none}}
+
+/* Voyage : les six villes en vignettes */
+.loges{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin:0 0 1.4em}
+.loges a{display:block;text-decoration:none;background:var(--nuit)}
+.loges img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 0}
+.loges b{display:block;font-family:var(--titre);font-weight:400;color:var(--clair);font-size:clamp(19px,1.6vw,23px);padding:8px 10px 0}
+.loges span{display:block;font-style:italic;font-size:.82em;padding:0 10px 10px}
+.loges a:hover b{text-decoration:underline}
+@media(max-width:900px){.loges{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Pied de page en quatre colonnes */
+footer .pied4{grid-template-columns:repeat(4,minmax(0,1fr))}
+footer .pied4 h3{margin-top:0}
+footer .legal{max-width:none;margin:0;padding:14px max(5vw,16px) 26px;font-size:.82em;border-top:1px solid rgba(241,231,201,.18)}
+footer .legal a{text-decoration:none}footer .legal a:hover{text-decoration:underline}
+@media(max-width:860px){footer .pied4{grid-template-columns:1fr 1fr}}
+.ancres{display:block}
+.compact .carte-v>div{padding:12px 14px 14px}.compact .carte-v .chiffres{font-size:.85em}.compact .carte-v .chiffres b{display:block}
+.compact .carte-v .act a{font-size:.9em}
+.band.reserver{background:var(--nuit-claire);border-block:2px solid var(--ambre)}
+.rayon.seul .offre .vis{align-self:stretch;display:flex;align-items:center}
+
 /* En-têtes illustrés */
 .simple.nuit{background:var(--nuit);padding-bottom:clamp(28px,4vw,56px)}.simple.nuit.pano{padding-bottom:0}
 .tetiere{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,76px);align-items:center}.tetiere h1{font-size:clamp(27px,3.5vw,50px)}
