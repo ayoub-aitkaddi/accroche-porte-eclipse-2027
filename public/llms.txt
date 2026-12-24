@@ -2,34 +2,55 @@
 
 > Local times and duration of the total solar eclipse of 2 August 2027 in six cities, in French, English and Spanish. Morocco uses GMT since 20 September 2026.
 
-## Cities
-- [Tangier](https://eclipsorama.com/en/tangier/): totality 08:44:44 to 08:49:35 local time (UTC+0), 4 min 52 s
-- [Tetouan](https://eclipsorama.com/en/tetouan/): totality 08:45:11 to 08:50:02 local time (UTC+0), 4 min 52 s
-- [Tarifa](https://eclipsorama.com/en/tarifa/): totality 10:45:09 to 10:49:48 local time (UTC+2), 4 min 40 s
-- [Cadiz](https://eclipsorama.com/en/cadiz/): totality 10:45:25 to 10:48:20 local time (UTC+2), 2 min 56 s
-- [Malaga](https://eclipsorama.com/en/malaga/): totality 10:48:09 to 10:50:04 local time (UTC+2), 1 min 56 s
-- [Luxor](https://eclipsorama.com/en/luxor/): totality 13:02:06 to 13:08:28 local time (UTC+3), 6 min 23 s
+The [guide](https://eclipsorama.com/en/guides/) is kept up to date, in five chapters. The [blog](https://eclipsorama.com/en/blog/) has dated news ([RSS](https://eclipsorama.com/en/blog/rss.xml)).
 
-## Guides
-- [All guides](https://eclipsorama.com/en/guides/)
-- [Blog, newest first](https://eclipsorama.com/en/blog/) ([RSS](https://eclipsorama.com/en/blog/rss.xml))
-- [Pinhole card](https://eclipsorama.com/en/pinhole-card/)
-- [Hotel kit, prototype](https://eclipsorama.com/en/hotels/)
-- [Tangier or Tarifa: which side of the Strait for the eclipse?](https://eclipsorama.com/en/tangier-or-tarifa-eclipse-2027/)
-- [What to do if the sky is cloudy on eclipse day?](https://eclipsorama.com/en/cloudy-sky-eclipse-2027/)
-- [Watching the 2 August 2027 eclipse with children](https://eclipsorama.com/en/eclipse-2027-with-children/)
-- [Hotel or riad: how to prepare guests for 2 August 2027](https://eclipsorama.com/en/prepare-hotel-riad-eclipse-2027/)
-- [Why Morocco’s time changed (and why it matters for the eclipse)](https://eclipsorama.com/en/morocco-time-eclipse-2027/)
-- [Watching the eclipse from the Tarifa–Tangier ferry: a good idea?](https://eclipsorama.com/en/tarifa-tangier-ferry-eclipse-2027/)
-- [Photographing the eclipse with a phone without harming your eyes or your camera](https://eclipsorama.com/en/photograph-eclipse-2027-phone/)
-- [Where will the 2027 eclipse be total, and where only partial?](https://eclipsorama.com/en/where-total-or-partial-eclipse-2027/)
-- [Luxor or Andalusia: more totality or less heat?](https://eclipsorama.com/en/luxor-or-andalusia-eclipse-2027/)
-- [ISO 12312-2 eclipse glasses: how to buy and check yours](https://eclipsorama.com/en/eclipse-glasses-iso-12312-2/)
-- [Tangier or Tetouan: both get 4 min 52 s, so which one?](https://eclipsorama.com/en/tangier-or-tetouan-eclipse-2027/)
-- [Tarifa, Cadiz or Malaga: which city should you choose?](https://eclipsorama.com/en/tarifa-cadiz-or-malaga-eclipse-2027/)
-- [Getting to Tarifa or Cadiz without a car for the 2027 eclipse](https://eclipsorama.com/en/tarifa-cadiz-without-a-car-eclipse-2027/)
-- [Free 2027 eclipse countdown for your website](https://eclipsorama.com/en/eclipse-2027-countdown-widget/)
+## Guide 1: Choose your city
+- [Chapter contents](https://eclipsorama.com/en/guides/choose-your-city/)
+- [Tangier](https://eclipsorama.com/en/guides/choose-your-city/tangier/): totality 08:44:44 to 08:49:35 local time (UTC+0), 4 min 52 s
+- [Tetouan](https://eclipsorama.com/en/guides/choose-your-city/tetouan/): totality 08:45:11 to 08:50:02 local time (UTC+0), 4 min 52 s
+- [Tarifa](https://eclipsorama.com/en/guides/choose-your-city/tarifa/): totality 10:45:09 to 10:49:48 local time (UTC+2), 4 min 40 s
+- [Cadiz](https://eclipsorama.com/en/guides/choose-your-city/cadiz/): totality 10:45:25 to 10:48:20 local time (UTC+2), 2 min 56 s
+- [Malaga](https://eclipsorama.com/en/guides/choose-your-city/malaga/): totality 10:48:09 to 10:50:04 local time (UTC+2), 1 min 56 s
+- [Luxor](https://eclipsorama.com/en/guides/choose-your-city/luxor/): totality 13:02:06 to 13:08:28 local time (UTC+3), 6 min 23 s
+- [Tangier or Tarifa: which side of the Strait for the eclipse?](https://eclipsorama.com/en/guides/choose-your-city/tangier-or-tarifa-eclipse-2027/)
+- [Where will the 2027 eclipse be total, and where only partial?](https://eclipsorama.com/en/guides/choose-your-city/where-total-or-partial-eclipse-2027/)
+- [Luxor or Andalusia: more totality or less heat?](https://eclipsorama.com/en/guides/choose-your-city/luxor-or-andalusia-eclipse-2027/)
+- [Tangier or Tetouan: both get 4 min 52 s, so which one?](https://eclipsorama.com/en/guides/choose-your-city/tangier-or-tetouan-eclipse-2027/)
+- [Tarifa, Cadiz or Malaga: which city should you choose?](https://eclipsorama.com/en/guides/choose-your-city/tarifa-cadiz-or-malaga-eclipse-2027/)
+- [Gibraltar or Tarifa: where to watch the 2 August 2027 eclipse](https://eclipsorama.com/en/guides/choose-your-city/gibraltar-or-tarifa-eclipse-2027/)
+
+## Guide 2: Getting there and staying
+- [Chapter contents](https://eclipsorama.com/en/guides/getting-there-and-staying/)
+- [Watching the eclipse from the Tarifa–Tangier ferry: a good idea?](https://eclipsorama.com/en/guides/getting-there-and-staying/tarifa-tangier-ferry-eclipse-2027/)
+- [Hotel or riad: how to prepare guests for 2 August 2027](https://eclipsorama.com/en/guides/getting-there-and-staying/prepare-hotel-riad-eclipse-2027/)
+- [Getting to Tarifa or Cadiz without a car for the 2027 eclipse](https://eclipsorama.com/en/guides/getting-there-and-staying/tarifa-cadiz-without-a-car-eclipse-2027/)
+- [Flying in from the US for the 2027 eclipse: which airport should you pick?](https://eclipsorama.com/en/guides/getting-there-and-staying/which-airport-from-usa-eclipse-2027/)
+- [Watching the eclipse from a Nile cruise in Luxor: is it a good idea?](https://eclipsorama.com/en/guides/getting-there-and-staying/nile-cruise-luxor-eclipse-2027/)
+
+## Guide 3: Eclipse day
+- [Chapter contents](https://eclipsorama.com/en/guides/eclipse-day/)
+- [All the eclipse times, from start to finish](https://eclipsorama.com/en/guides/eclipse-day/full-times/)
+- [Why Morocco’s time changed (and why it matters for the eclipse)](https://eclipsorama.com/en/guides/eclipse-day/morocco-time-eclipse-2027/)
+- [What to do if the sky is cloudy on eclipse day?](https://eclipsorama.com/en/guides/eclipse-day/cloudy-sky-eclipse-2027/)
+- [What to pack for eclipse day on 2 August 2027](https://eclipsorama.com/en/guides/eclipse-day/eclipse-day-bag-2-august-2027/)
+
+## Guide 4: Watch safely
+- [Chapter contents](https://eclipsorama.com/en/guides/watch-safely/)
+- [ISO 12312-2 eclipse glasses: how to buy and check yours](https://eclipsorama.com/en/guides/watch-safely/eclipse-glasses-iso-12312-2/)
+- [Watching the 2 August 2027 eclipse with children](https://eclipsorama.com/en/guides/watch-safely/eclipse-2027-with-children/)
+- [Make a pinhole card](https://eclipsorama.com/en/guides/watch-safely/pinhole-card/)
+- [Photographing the eclipse with a phone without harming your eyes or your camera](https://eclipsorama.com/en/guides/watch-safely/photograph-eclipse-2027-phone/)
+
+## Guide 5: Tools
+- [Chapter contents](https://eclipsorama.com/en/guides/tools/)
+- [The eclipse in your calendar and on paper](https://eclipsorama.com/en/guides/tools/calendar-and-printable-sheet/)
+- [Free 2027 eclipse countdown for your website](https://eclipsorama.com/en/guides/tools/eclipse-2027-countdown-widget/)
+- [Eclipse times as open data](https://eclipsorama.com/en/guides/tools/open-data/)
+
+## Blog
+- 2026-12-24: [Why Eclipsorama](https://eclipsorama.com/en/blog/why-eclipsorama/)
 
 ## Shop
 - [Posters, sold on Etsy, shipped to the US only](https://eclipsorama.com/en/posters/)
 - [Host pack, coming soon](https://eclipsorama.com/en/host-pack/)
+- [Hotel kit, prototype](https://eclipsorama.com/en/hotels/)

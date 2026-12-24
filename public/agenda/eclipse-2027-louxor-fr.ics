@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Eclipsorama//Eclipse 2027//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-louxor-entiere-fr@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T084019Z
+DTEND:20270802T112631Z
+SUMMARY:Éclipse à Louxor\, du début à la fin
+LOCATION:Louxor\, Égypte
+DESCRIPTION:Heures locales à Louxor (UTC+3) :\nDébut de l’éclipse pa
+ rtielle : 11:40:19\nDébut de la totalité : 13:02:06\nMaximum : 13:05:1
+ 7\nFin de la totalité : 13:08:28\nFin de l’éclipse partielle : 14:26
+ :31\nDes lunettes ISO 12312-2 pendant toutes les phases partielles. On l
+ es retire seulement quand le Soleil est entièrement caché\, on les rem
+ et au premier éclat.\nhttps://eclipsorama.com/guides/choisir-sa-ville/l
+ ouxor/
+URL:https://eclipsorama.com/guides/choisir-sa-ville/louxor/
+END:VEVENT
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-louxor-totalite-fr@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T100206Z
+DTEND:20270802T100828Z
+SUMMARY:Totalité à Louxor : 13:02:06 à 13:08:28\, heure locale
+LOCATION:Louxor\, Égypte
+DESCRIPTION:Heures locales à Louxor (UTC+3) :\nDébut de l’éclipse pa
+ rtielle : 11:40:19\nDébut de la totalité : 13:02:06\nMaximum : 13:05:1
+ 7\nFin de la totalité : 13:08:28\nFin de l’éclipse partielle : 14:26
+ :31\nDes lunettes ISO 12312-2 pendant toutes les phases partielles. On l
+ es retire seulement quand le Soleil est entièrement caché\, on les rem
+ et au premier éclat.\nhttps://eclipsorama.com/guides/choisir-sa-ville/l
+ ouxor/
+URL:https://eclipsorama.com/guides/choisir-sa-ville/louxor/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Totalité à Louxor : 13:02:06 à 13:08:28\, heure locale
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

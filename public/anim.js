@@ -1,6 +1,6 @@
 {const H=document.documentElement,$$=(s,r=document)=>[...r.querySelectorAll(s)],calme=matchMedia('(prefers-reduced-motion:reduce)').matches;
-// Compte à rebours, en jours entiers (2 août 2027, début à Cadix : 08:45 UTC)
-const n=Math.ceil((Date.UTC(2027,7,2,8,44)-Date.now())/864e5);
+// Compte à rebours, en jours entiers de calendrier, comme dans le blog
+const n=(d=>Math.round((Date.UTC(2027,7,2)-Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()))/864e5))(new Date);
 if(n>0)$$('[data-jours]').forEach(p=>{const [a,b]=p.dataset.jours.split('|'),t=document.createElement('b');p.append(a,t,b);t.textContent=n;
  if(!calme){const d=performance.now(),m=x=>{const u=Math.min(1,(x-d)/1100);t.textContent=Math.round(n+(1-u)**3*60);u<1&&requestAnimationFrame(m)};requestAnimationFrame(m)}});
 // Accueil : le petit logo du menu apparaît quand le grand sort de l'écran

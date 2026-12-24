@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Eclipsorama//Eclipse 2027//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-malaga-entiere-fr@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T074209Z
+DTEND:20270802T100236Z
+SUMMARY:Éclipse à Malaga\, du début à la fin
+LOCATION:Malaga\, Espagne
+DESCRIPTION:Heures locales à Malaga (UTC+2) :\nDébut de l’éclipse pa
+ rtielle : 09:42:09\nDébut de la totalité : 10:48:09\nMaximum : 10:49:0
+ 6\nFin de la totalité : 10:50:04\nFin de l’éclipse partielle : 12:02
+ :36\nDes lunettes ISO 12312-2 pendant toutes les phases partielles. On l
+ es retire seulement quand le Soleil est entièrement caché\, on les rem
+ et au premier éclat.\nhttps://eclipsorama.com/guides/choisir-sa-ville/m
+ alaga/
+URL:https://eclipsorama.com/guides/choisir-sa-ville/malaga/
+END:VEVENT
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-malaga-totalite-fr@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T084809Z
+DTEND:20270802T085004Z
+SUMMARY:Totalité à Malaga : 10:48:09 à 10:50:04\, heure locale
+LOCATION:Malaga\, Espagne
+DESCRIPTION:Heures locales à Malaga (UTC+2) :\nDébut de l’éclipse pa
+ rtielle : 09:42:09\nDébut de la totalité : 10:48:09\nMaximum : 10:49:0
+ 6\nFin de la totalité : 10:50:04\nFin de l’éclipse partielle : 12:02
+ :36\nDes lunettes ISO 12312-2 pendant toutes les phases partielles. On l
+ es retire seulement quand le Soleil est entièrement caché\, on les rem
+ et au premier éclat.\nhttps://eclipsorama.com/guides/choisir-sa-ville/m
+ alaga/
+URL:https://eclipsorama.com/guides/choisir-sa-ville/malaga/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Totalité à Malaga : 10:48:09 à 10:50:04\, heure locale
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

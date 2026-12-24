@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Eclipsorama//Eclipse 2027//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-louxor-entiere-en@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T084019Z
+DTEND:20270802T112631Z
+SUMMARY:Eclipse in Luxor\, start to finish
+LOCATION:Luxor\, Egypt
+DESCRIPTION:Local times in Luxor (UTC+3):\nPartial eclipse begins: 11:40:
+ 19\nTotality begins: 13:02:06\nMaximum: 13:05:17\nTotality ends: 13:08:2
+ 8\nPartial eclipse ends: 14:26:31\nWear ISO 12312-2 glasses during all t
+ he partial phases. Take them off only when the Sun is completely hidden\
+ , and put them back on at the first flash.\nhttps://eclipsorama.com/en/g
+ uides/choose-your-city/luxor/
+URL:https://eclipsorama.com/en/guides/choose-your-city/luxor/
+END:VEVENT
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-louxor-totalite-en@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T100206Z
+DTEND:20270802T100828Z
+SUMMARY:Totality in Luxor: 13:02:06 to 13:08:28 local time
+LOCATION:Luxor\, Egypt
+DESCRIPTION:Local times in Luxor (UTC+3):\nPartial eclipse begins: 11:40:
+ 19\nTotality begins: 13:02:06\nMaximum: 13:05:17\nTotality ends: 13:08:2
+ 8\nPartial eclipse ends: 14:26:31\nWear ISO 12312-2 glasses during all t
+ he partial phases. Take them off only when the Sun is completely hidden\
+ , and put them back on at the first flash.\nhttps://eclipsorama.com/en/g
+ uides/choose-your-city/luxor/
+URL:https://eclipsorama.com/en/guides/choose-your-city/luxor/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Totality in Luxor: 13:02:06 to 13:08:28 local time
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

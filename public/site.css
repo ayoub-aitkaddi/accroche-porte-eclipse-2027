@@ -65,11 +65,20 @@ tbody tr:nth-child(odd){background:var(--fond-sombre)}td b,.f td{color:var(--cla
 .programme li:nth-child(even){font-style:italic;color:var(--clair)}.programme li:nth-child(3n+1){font-size:clamp(23px,2.7vw,37px)}
 .programme a{text-decoration:none}.programme a:hover{text-decoration:underline}
 
-/* Page Guides : quatre besoins, quatre phases de l'éclipse ; les filets imitent la gravure */
+/* Page Guides : cinq chapitres, cinq phases de l'éclipse ; les filets imitent la gravure */
 .besoin{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,4vw,64px);align-items:start;padding-bottom:clamp(30px,4vw,56px)}.besoin+.besoin{padding-top:clamp(40px,5vw,68px);background:repeating-linear-gradient(var(--creme) 0 1px,transparent 1px 4px) top/100% 13px no-repeat}
-.besoin h2{margin:.35em 0 0}.phase{display:block;width:clamp(84px,11vw,138px);height:auto}
+.besoin h2{margin:.35em 0 0}.besoin h2 a{text-decoration:none}.besoin h2 a:hover{text-decoration:underline}.phase{display:block;width:clamp(84px,11vw,138px);height:auto}
 .besoin ul{list-style:none;padding:0;margin:0}.besoin li{margin:0 0 1.5em}.besoin li a{font-family:var(--titre);font-size:clamp(21px,2vw,28px);line-height:1.2;color:var(--clair);text-decoration:none}.besoin li a:hover{text-decoration:underline}.besoin li p{margin:.3em 0 0}
-@media(max-width:760px){.besoin{grid-template-columns:1fr}.besoin>div{display:flex;align-items:center;gap:18px}.besoin h2{margin:0}.phase{flex:none;width:72px}}
+@media(max-width:760px){.besoin{grid-template-columns:1fr}.besoin>div:first-child{display:flex;align-items:center;gap:18px}.besoin h2{margin:0}.phase{flex:none;width:72px}}
+
+/* Guides : départ, six villes, pages voisines */
+.depart{padding-bottom:0}.depart .contenu{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:4px clamp(20px,4vw,56px);max-width:none}.depart li a{font-family:var(--titre);font-size:clamp(21px,1.9vw,26px);line-height:1.2;color:var(--clair);text-decoration:none}.depart li a:hover{text-decoration:underline}.depart li p{margin:.3em 0 0}
+.six{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 22px;margin:0 0 2em}.besoin .six{margin:0 0 2em}.six li,.besoin .six li{margin:0}.six li a{font-family:var(--titre);font-size:clamp(21px,2vw,28px);line-height:1.2;color:var(--clair);text-decoration:none}.six li a:hover{text-decoration:underline}@media(max-width:520px){.six{grid-template-columns:1fr 1fr}}.six span{display:block;font-style:italic}
+.sommaire{list-style:none;padding:0;margin:0}.sommaire li{margin:0 0 1.5em}.sommaire li a{font-family:var(--titre);font-size:clamp(21px,2vw,28px);line-height:1.2;color:var(--clair);text-decoration:none}.sommaire li a:hover{text-decoration:underline}.sommaire li p{margin:.3em 0 0}
+.chap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(18px,4vw,56px);align-items:center}
+.suivre{padding-top:0}.suivre .in{display:grid;grid-template-columns:1fr 1fr;gap:16px clamp(20px,5vw,70px);width:100%;padding-top:34px;background:repeating-linear-gradient(var(--creme) 0 1px,transparent 1px 4px) top/100% 13px no-repeat}.suivre a{display:block;font-family:var(--titre);line-height:1.25;color:var(--clair)}.suivre a:hover{text-decoration:underline}.suivre a:last-child{text-align:right}.suivre span{display:block;font:italic 1em/1.4 "IM Fell English","Times New Roman",serif;color:var(--creme)}
+.champs dt{font-family:ui-monospace,Consolas,monospace;font-size:.85em;overflow-wrap:anywhere;color:var(--clair)}.champs dd{margin:0 0 1em}
+@media(max-width:760px){.chap{grid-template-columns:1fr}.chap .phase{width:72px}}
 
 /* Blog : un journal, mois par mois, avec les jours qui restent */
 .mois{padding-top:clamp(34px,4vw,56px);margin-top:clamp(14px,2vw,26px);background:repeating-linear-gradient(var(--creme) 0 1px,transparent 1px 4px) top/100% 13px no-repeat}
@@ -128,6 +137,9 @@ figure.att{rotate:-5deg;scale:1.05}figure.att.vu{rotate:0deg;scale:1;transition:
 .programme a{display:inline-block;transition:translate .2s,color .2s}.programme a:hover{translate:0 -3px}
 }
 @media(max-width:385px){.barre{font-size:14.5px;padding-inline:12px}.barre .m img{height:24px}.barre .ln{gap:0 6px}}
+
+/* Fiche à imprimer : seule sur la page */
+@media print{body:has(.fiche){background:#fff}body:has(.fiche)>:not(main),body:has(.fiche) main>:not(#fiche),#fiche h2,.ecran{display:none!important}#fiche .band{padding:0;background:none}#fiche *{color:#000!important;background:none!important;border-color:#000!important}#fiche .tb{overflow:visible}#fiche th,#fiche td{padding:.35em .5em;border-bottom:1px solid #000}}
 
 /* En-têtes illustrés */
 .simple.nuit{background:var(--nuit);padding-bottom:clamp(28px,4vw,56px)}.simple.nuit.pano{padding-bottom:0}

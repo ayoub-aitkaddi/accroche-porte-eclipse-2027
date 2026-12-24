@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Eclipsorama//Eclipse 2027//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-cadix-entiere-en@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T074048Z
+DTEND:20270802T095934Z
+SUMMARY:Eclipse in Cadiz\, start to finish
+LOCATION:Cadiz\, Spain
+DESCRIPTION:Local times in Cadiz (UTC+2):\nPartial eclipse begins: 09:40:
+ 48\nTotality begins: 10:45:25\nMaximum: 10:46:52\nTotality ends: 10:48:2
+ 0\nPartial eclipse ends: 11:59:34\nWear ISO 12312-2 glasses during all t
+ he partial phases. Take them off only when the Sun is completely hidden\
+ , and put them back on at the first flash.\nhttps://eclipsorama.com/en/g
+ uides/choose-your-city/cadiz/
+URL:https://eclipsorama.com/en/guides/choose-your-city/cadiz/
+END:VEVENT
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-cadix-totalite-en@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T084525Z
+DTEND:20270802T084820Z
+SUMMARY:Totality in Cadiz: 10:45:25 to 10:48:20 local time
+LOCATION:Cadiz\, Spain
+DESCRIPTION:Local times in Cadiz (UTC+2):\nPartial eclipse begins: 09:40:
+ 48\nTotality begins: 10:45:25\nMaximum: 10:46:52\nTotality ends: 10:48:2
+ 0\nPartial eclipse ends: 11:59:34\nWear ISO 12312-2 glasses during all t
+ he partial phases. Take them off only when the Sun is completely hidden\
+ , and put them back on at the first flash.\nhttps://eclipsorama.com/en/g
+ uides/choose-your-city/cadiz/
+URL:https://eclipsorama.com/en/guides/choose-your-city/cadiz/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Totality in Cadiz: 10:45:25 to 10:48:20 local time
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Eclipsorama//Eclipse 2027//ES
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-louxor-entiere-es@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T084019Z
+DTEND:20270802T112631Z
+SUMMARY:Eclipse en Luxor\, de principio a fin
+LOCATION:Luxor\, Egipto
+DESCRIPTION:Hora local en Luxor (UTC+3):\nEmpieza el eclipse parcial: 11:
+ 40:19\nEmpieza la totalidad: 13:02:06\nMáximo: 13:05:17\nTermina la tot
+ alidad: 13:08:28\nTermina el eclipse parcial: 14:26:31\nGafas ISO 12312-
+ 2 durante todas las fases parciales. Quítatelas solo cuando el Sol est
+ é completamente oculto y vuelve a ponértelas al primer destello.\nhttp
+ s://eclipsorama.com/es/guias/elegir-ciudad/luxor/
+URL:https://eclipsorama.com/es/guias/elegir-ciudad/luxor/
+END:VEVENT
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-louxor-totalite-es@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T100206Z
+DTEND:20270802T100828Z
+SUMMARY:Totalidad en Luxor: de 13:02:06 a 13:08:28\, hora local
+LOCATION:Luxor\, Egipto
+DESCRIPTION:Hora local en Luxor (UTC+3):\nEmpieza el eclipse parcial: 11:
+ 40:19\nEmpieza la totalidad: 13:02:06\nMáximo: 13:05:17\nTermina la tot
+ alidad: 13:08:28\nTermina el eclipse parcial: 14:26:31\nGafas ISO 12312-
+ 2 durante todas las fases parciales. Quítatelas solo cuando el Sol est
+ é completamente oculto y vuelve a ponértelas al primer destello.\nhttp
+ s://eclipsorama.com/es/guias/elegir-ciudad/luxor/
+URL:https://eclipsorama.com/es/guias/elegir-ciudad/luxor/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Totalidad en Luxor: de 13:02:06 a 13:08:28\, hora local
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

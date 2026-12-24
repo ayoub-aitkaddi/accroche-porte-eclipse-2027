@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Eclipsorama//Eclipse 2027//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-tanger-entiere-en@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T074040Z
+DTEND:20270802T100024Z
+SUMMARY:Eclipse in Tangier\, start to finish
+LOCATION:Tangier\, Morocco
+DESCRIPTION:Local times in Tangier (UTC+0):\nPartial eclipse begins: 07:4
+ 0:40\nTotality begins: 08:44:44\nMaximum: 08:47:09\nTotality ends: 08:49
+ :35\nPartial eclipse ends: 10:00:24\nWear ISO 12312-2 glasses during all
+  the partial phases. Take them off only when the Sun is completely hidde
+ n\, and put them back on at the first flash.\nhttps://eclipsorama.com/en
+ /guides/choose-your-city/tangier/
+URL:https://eclipsorama.com/en/guides/choose-your-city/tangier/
+END:VEVENT
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-tanger-totalite-en@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T084444Z
+DTEND:20270802T084935Z
+SUMMARY:Totality in Tangier: 08:44:44 to 08:49:35 local time
+LOCATION:Tangier\, Morocco
+DESCRIPTION:Local times in Tangier (UTC+0):\nPartial eclipse begins: 07:4
+ 0:40\nTotality begins: 08:44:44\nMaximum: 08:47:09\nTotality ends: 08:49
+ :35\nPartial eclipse ends: 10:00:24\nWear ISO 12312-2 glasses during all
+  the partial phases. Take them off only when the Sun is completely hidde
+ n\, and put them back on at the first flash.\nhttps://eclipsorama.com/en
+ /guides/choose-your-city/tangier/
+URL:https://eclipsorama.com/en/guides/choose-your-city/tangier/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Totality in Tangier: 08:44:44 to 08:49:35 local time
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Eclipsorama//Eclipse 2027//ES
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-tanger-entiere-es@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T074040Z
+DTEND:20270802T100024Z
+SUMMARY:Eclipse en Tánger\, de principio a fin
+LOCATION:Tánger\, Marruecos
+DESCRIPTION:Hora local en Tánger (UTC+0):\nEmpieza el eclipse parcial: 0
+ 7:40:40\nEmpieza la totalidad: 08:44:44\nMáximo: 08:47:09\nTermina la t
+ otalidad: 08:49:35\nTermina el eclipse parcial: 10:00:24\nGafas ISO 1231
+ 2-2 durante todas las fases parciales. Quítatelas solo cuando el Sol es
+ té completamente oculto y vuelve a ponértelas al primer destello.\nhtt
+ ps://eclipsorama.com/es/guias/elegir-ciudad/tanger/
+URL:https://eclipsorama.com/es/guias/elegir-ciudad/tanger/
+END:VEVENT
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-tanger-totalite-es@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T084444Z
+DTEND:20270802T084935Z
+SUMMARY:Totalidad en Tánger: de 08:44:44 a 08:49:35\, hora local
+LOCATION:Tánger\, Marruecos
+DESCRIPTION:Hora local en Tánger (UTC+0):\nEmpieza el eclipse parcial: 0
+ 7:40:40\nEmpieza la totalidad: 08:44:44\nMáximo: 08:47:09\nTermina la t
+ otalidad: 08:49:35\nTermina el eclipse parcial: 10:00:24\nGafas ISO 1231
+ 2-2 durante todas las fases parciales. Quítatelas solo cuando el Sol es
+ té completamente oculto y vuelve a ponértelas al primer destello.\nhtt
+ ps://eclipsorama.com/es/guias/elegir-ciudad/tanger/
+URL:https://eclipsorama.com/es/guias/elegir-ciudad/tanger/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Totalidad en Tánger: de 08:44:44 a 08:49:35\, hora local
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

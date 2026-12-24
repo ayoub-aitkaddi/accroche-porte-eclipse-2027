@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Eclipsorama//Eclipse 2027//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-tarifa-entiere-fr@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T074056Z
+DTEND:20270802T100044Z
+SUMMARY:Éclipse à Tarifa\, du début à la fin
+LOCATION:Tarifa\, Espagne
+DESCRIPTION:Heures locales à Tarifa (UTC+2) :\nDébut de l’éclipse pa
+ rtielle : 09:40:56\nDébut de la totalité : 10:45:09\nMaximum : 10:47:2
+ 8\nFin de la totalité : 10:49:48\nFin de l’éclipse partielle : 12:00
+ :44\nDes lunettes ISO 12312-2 pendant toutes les phases partielles. On l
+ es retire seulement quand le Soleil est entièrement caché\, on les rem
+ et au premier éclat.\nhttps://eclipsorama.com/guides/choisir-sa-ville/t
+ arifa/
+URL:https://eclipsorama.com/guides/choisir-sa-ville/tarifa/
+END:VEVENT
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-tarifa-totalite-fr@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T084509Z
+DTEND:20270802T084948Z
+SUMMARY:Totalité à Tarifa : 10:45:09 à 10:49:48\, heure locale
+LOCATION:Tarifa\, Espagne
+DESCRIPTION:Heures locales à Tarifa (UTC+2) :\nDébut de l’éclipse pa
+ rtielle : 09:40:56\nDébut de la totalité : 10:45:09\nMaximum : 10:47:2
+ 8\nFin de la totalité : 10:49:48\nFin de l’éclipse partielle : 12:00
+ :44\nDes lunettes ISO 12312-2 pendant toutes les phases partielles. On l
+ es retire seulement quand le Soleil est entièrement caché\, on les rem
+ et au premier éclat.\nhttps://eclipsorama.com/guides/choisir-sa-ville/t
+ arifa/
+URL:https://eclipsorama.com/guides/choisir-sa-ville/tarifa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Totalité à Tarifa : 10:45:09 à 10:49:48\, heure locale
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Eclipsorama//Eclipse 2027//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-tetouan-entiere-fr@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T074050Z
+DTEND:20270802T100109Z
+SUMMARY:Éclipse à Tétouan\, du début à la fin
+LOCATION:Tétouan\, Maroc
+DESCRIPTION:Heures locales à Tétouan (UTC+0) :\nDébut de l’éclipse 
+ partielle : 07:40:50\nDébut de la totalité : 08:45:11\nMaximum : 08:47
+ :36\nFin de la totalité : 08:50:02\nFin de l’éclipse partielle : 10:
+ 01:09\nDes lunettes ISO 12312-2 pendant toutes les phases partielles. On
+  les retire seulement quand le Soleil est entièrement caché\, on les r
+ emet au premier éclat.\nhttps://eclipsorama.com/guides/choisir-sa-ville
+ /tetouan/
+URL:https://eclipsorama.com/guides/choisir-sa-ville/tetouan/
+END:VEVENT
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-tetouan-totalite-fr@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T084511Z
+DTEND:20270802T085002Z
+SUMMARY:Totalité à Tétouan : 08:45:11 à 08:50:02\, heure locale
+LOCATION:Tétouan\, Maroc
+DESCRIPTION:Heures locales à Tétouan (UTC+0) :\nDébut de l’éclipse 
+ partielle : 07:40:50\nDébut de la totalité : 08:45:11\nMaximum : 08:47
+ :36\nFin de la totalité : 08:50:02\nFin de l’éclipse partielle : 10:
+ 01:09\nDes lunettes ISO 12312-2 pendant toutes les phases partielles. On
+  les retire seulement quand le Soleil est entièrement caché\, on les r
+ emet au premier éclat.\nhttps://eclipsorama.com/guides/choisir-sa-ville
+ /tetouan/
+URL:https://eclipsorama.com/guides/choisir-sa-ville/tetouan/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Totalité à Tétouan : 08:45:11 à 08:50:02\, heure locale
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

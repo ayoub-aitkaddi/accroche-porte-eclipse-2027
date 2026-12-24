@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Eclipsorama//Eclipse 2027//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-tarifa-entiere-en@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T074056Z
+DTEND:20270802T100044Z
+SUMMARY:Eclipse in Tarifa\, start to finish
+LOCATION:Tarifa\, Spain
+DESCRIPTION:Local times in Tarifa (UTC+2):\nPartial eclipse begins: 09:40
+ :56\nTotality begins: 10:45:09\nMaximum: 10:47:28\nTotality ends: 10:49:
+ 48\nPartial eclipse ends: 12:00:44\nWear ISO 12312-2 glasses during all 
+ the partial phases. Take them off only when the Sun is completely hidden
+ \, and put them back on at the first flash.\nhttps://eclipsorama.com/en/
+ guides/choose-your-city/tarifa/
+URL:https://eclipsorama.com/en/guides/choose-your-city/tarifa/
+END:VEVENT
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-tarifa-totalite-en@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T084509Z
+DTEND:20270802T084948Z
+SUMMARY:Totality in Tarifa: 10:45:09 to 10:49:48 local time
+LOCATION:Tarifa\, Spain
+DESCRIPTION:Local times in Tarifa (UTC+2):\nPartial eclipse begins: 09:40
+ :56\nTotality begins: 10:45:09\nMaximum: 10:47:28\nTotality ends: 10:49:
+ 48\nPartial eclipse ends: 12:00:44\nWear ISO 12312-2 glasses during all 
+ the partial phases. Take them off only when the Sun is completely hidden
+ \, and put them back on at the first flash.\nhttps://eclipsorama.com/en/
+ guides/choose-your-city/tarifa/
+URL:https://eclipsorama.com/en/guides/choose-your-city/tarifa/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Totality in Tarifa: 10:45:09 to 10:49:48 local time
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

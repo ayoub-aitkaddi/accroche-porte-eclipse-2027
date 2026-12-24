@@ -1,0 +1,1 @@
+{const b=document.getElementById('imp');b.hidden=false;b.onclick=()=>print()}

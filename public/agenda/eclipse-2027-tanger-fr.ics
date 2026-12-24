@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Eclipsorama//Eclipse 2027//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-tanger-entiere-fr@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T074040Z
+DTEND:20270802T100024Z
+SUMMARY:Éclipse à Tanger\, du début à la fin
+LOCATION:Tanger\, Maroc
+DESCRIPTION:Heures locales à Tanger (UTC+0) :\nDébut de l’éclipse pa
+ rtielle : 07:40:40\nDébut de la totalité : 08:44:44\nMaximum : 08:47:0
+ 9\nFin de la totalité : 08:49:35\nFin de l’éclipse partielle : 10:00
+ :24\nDes lunettes ISO 12312-2 pendant toutes les phases partielles. On l
+ es retire seulement quand le Soleil est entièrement caché\, on les rem
+ et au premier éclat.\nhttps://eclipsorama.com/guides/choisir-sa-ville/t
+ anger/
+URL:https://eclipsorama.com/guides/choisir-sa-ville/tanger/
+END:VEVENT
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-tanger-totalite-fr@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T084444Z
+DTEND:20270802T084935Z
+SUMMARY:Totalité à Tanger : 08:44:44 à 08:49:35\, heure locale
+LOCATION:Tanger\, Maroc
+DESCRIPTION:Heures locales à Tanger (UTC+0) :\nDébut de l’éclipse pa
+ rtielle : 07:40:40\nDébut de la totalité : 08:44:44\nMaximum : 08:47:0
+ 9\nFin de la totalité : 08:49:35\nFin de l’éclipse partielle : 10:00
+ :24\nDes lunettes ISO 12312-2 pendant toutes les phases partielles. On l
+ es retire seulement quand le Soleil est entièrement caché\, on les rem
+ et au premier éclat.\nhttps://eclipsorama.com/guides/choisir-sa-ville/t
+ anger/
+URL:https://eclipsorama.com/guides/choisir-sa-ville/tanger/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Totalité à Tanger : 08:44:44 à 08:49:35\, heure locale
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Eclipsorama//Eclipse 2027//ES
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-malaga-entiere-es@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T074209Z
+DTEND:20270802T100236Z
+SUMMARY:Eclipse en Málaga\, de principio a fin
+LOCATION:Málaga\, España
+DESCRIPTION:Hora local en Málaga (UTC+2):\nEmpieza el eclipse parcial: 0
+ 9:42:09\nEmpieza la totalidad: 10:48:09\nMáximo: 10:49:06\nTermina la t
+ otalidad: 10:50:04\nTermina el eclipse parcial: 12:02:36\nGafas ISO 1231
+ 2-2 durante todas las fases parciales. Quítatelas solo cuando el Sol es
+ té completamente oculto y vuelve a ponértelas al primer destello.\nhtt
+ ps://eclipsorama.com/es/guias/elegir-ciudad/malaga/
+URL:https://eclipsorama.com/es/guias/elegir-ciudad/malaga/
+END:VEVENT
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-malaga-totalite-es@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T084809Z
+DTEND:20270802T085004Z
+SUMMARY:Totalidad en Málaga: de 10:48:09 a 10:50:04\, hora local
+LOCATION:Málaga\, España
+DESCRIPTION:Hora local en Málaga (UTC+2):\nEmpieza el eclipse parcial: 0
+ 9:42:09\nEmpieza la totalidad: 10:48:09\nMáximo: 10:49:06\nTermina la t
+ otalidad: 10:50:04\nTermina el eclipse parcial: 12:02:36\nGafas ISO 1231
+ 2-2 durante todas las fases parciales. Quítatelas solo cuando el Sol es
+ té completamente oculto y vuelve a ponértelas al primer destello.\nhtt
+ ps://eclipsorama.com/es/guias/elegir-ciudad/malaga/
+URL:https://eclipsorama.com/es/guias/elegir-ciudad/malaga/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Totalidad en Málaga: de 10:48:09 a 10:50:04\, hora local
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

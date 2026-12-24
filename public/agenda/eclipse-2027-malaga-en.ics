@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Eclipsorama//Eclipse 2027//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-malaga-entiere-en@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T074209Z
+DTEND:20270802T100236Z
+SUMMARY:Eclipse in Malaga\, start to finish
+LOCATION:Malaga\, Spain
+DESCRIPTION:Local times in Malaga (UTC+2):\nPartial eclipse begins: 09:42
+ :09\nTotality begins: 10:48:09\nMaximum: 10:49:06\nTotality ends: 10:50:
+ 04\nPartial eclipse ends: 12:02:36\nWear ISO 12312-2 glasses during all 
+ the partial phases. Take them off only when the Sun is completely hidden
+ \, and put them back on at the first flash.\nhttps://eclipsorama.com/en/
+ guides/choose-your-city/malaga/
+URL:https://eclipsorama.com/en/guides/choose-your-city/malaga/
+END:VEVENT
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-malaga-totalite-en@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T084809Z
+DTEND:20270802T085004Z
+SUMMARY:Totality in Malaga: 10:48:09 to 10:50:04 local time
+LOCATION:Malaga\, Spain
+DESCRIPTION:Local times in Malaga (UTC+2):\nPartial eclipse begins: 09:42
+ :09\nTotality begins: 10:48:09\nMaximum: 10:49:06\nTotality ends: 10:50:
+ 04\nPartial eclipse ends: 12:02:36\nWear ISO 12312-2 glasses during all 
+ the partial phases. Take them off only when the Sun is completely hidden
+ \, and put them back on at the first flash.\nhttps://eclipsorama.com/en/
+ guides/choose-your-city/malaga/
+URL:https://eclipsorama.com/en/guides/choose-your-city/malaga/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Totality in Malaga: 10:48:09 to 10:50:04 local time
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

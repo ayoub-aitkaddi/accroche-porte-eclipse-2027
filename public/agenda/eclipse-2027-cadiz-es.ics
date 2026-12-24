@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Eclipsorama//Eclipse 2027//ES
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-cadix-entiere-es@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T074048Z
+DTEND:20270802T095934Z
+SUMMARY:Eclipse en Cádiz\, de principio a fin
+LOCATION:Cádiz\, España
+DESCRIPTION:Hora local en Cádiz (UTC+2):\nEmpieza el eclipse parcial: 09
+ :40:48\nEmpieza la totalidad: 10:45:25\nMáximo: 10:46:52\nTermina la to
+ talidad: 10:48:20\nTermina el eclipse parcial: 11:59:34\nGafas ISO 12312
+ -2 durante todas las fases parciales. Quítatelas solo cuando el Sol est
+ é completamente oculto y vuelve a ponértelas al primer destello.\nhttp
+ s://eclipsorama.com/es/guias/elegir-ciudad/cadiz/
+URL:https://eclipsorama.com/es/guias/elegir-ciudad/cadiz/
+END:VEVENT
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-cadix-totalite-es@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T084525Z
+DTEND:20270802T084820Z
+SUMMARY:Totalidad en Cádiz: de 10:45:25 a 10:48:20\, hora local
+LOCATION:Cádiz\, España
+DESCRIPTION:Hora local en Cádiz (UTC+2):\nEmpieza el eclipse parcial: 09
+ :40:48\nEmpieza la totalidad: 10:45:25\nMáximo: 10:46:52\nTermina la to
+ talidad: 10:48:20\nTermina el eclipse parcial: 11:59:34\nGafas ISO 12312
+ -2 durante todas las fases parciales. Quítatelas solo cuando el Sol est
+ é completamente oculto y vuelve a ponértelas al primer destello.\nhttp
+ s://eclipsorama.com/es/guias/elegir-ciudad/cadiz/
+URL:https://eclipsorama.com/es/guias/elegir-ciudad/cadiz/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Totalidad en Cádiz: de 10:45:25 a 10:48:20\, hora local
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

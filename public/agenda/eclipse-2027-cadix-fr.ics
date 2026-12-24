@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Eclipsorama//Eclipse 2027//FR
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-cadix-entiere-fr@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T074048Z
+DTEND:20270802T095934Z
+SUMMARY:Éclipse à Cadix\, du début à la fin
+LOCATION:Cadix\, Espagne
+DESCRIPTION:Heures locales à Cadix (UTC+2) :\nDébut de l’éclipse par
+ tielle : 09:40:48\nDébut de la totalité : 10:45:25\nMaximum : 10:46:52
+ \nFin de la totalité : 10:48:20\nFin de l’éclipse partielle : 11:59:
+ 34\nDes lunettes ISO 12312-2 pendant toutes les phases partielles. On le
+ s retire seulement quand le Soleil est entièrement caché\, on les reme
+ t au premier éclat.\nhttps://eclipsorama.com/guides/choisir-sa-ville/ca
+ dix/
+URL:https://eclipsorama.com/guides/choisir-sa-ville/cadix/
+END:VEVENT
+BEGIN:VEVENT
+UID:eclipse-2027-08-02-cadix-totalite-fr@eclipsorama.com
+DTSTAMP:20261224T000000Z
+DTSTART:20270802T084525Z
+DTEND:20270802T084820Z
+SUMMARY:Totalité à Cadix : 10:45:25 à 10:48:20\, heure locale
+LOCATION:Cadix\, Espagne
+DESCRIPTION:Heures locales à Cadix (UTC+2) :\nDébut de l’éclipse par
+ tielle : 09:40:48\nDébut de la totalité : 10:45:25\nMaximum : 10:46:52
+ \nFin de la totalité : 10:48:20\nFin de l’éclipse partielle : 11:59:
+ 34\nDes lunettes ISO 12312-2 pendant toutes les phases partielles. On le
+ s retire seulement quand le Soleil est entièrement caché\, on les reme
+ t au premier éclat.\nhttps://eclipsorama.com/guides/choisir-sa-ville/ca
+ dix/
+URL:https://eclipsorama.com/guides/choisir-sa-ville/cadix/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Totalité à Cadix : 10:45:25 à 10:48:20\, heure locale
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
