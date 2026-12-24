@@ -7,6 +7,15 @@ AddType image/webp .webp
 # pour que chaque ancienne adresse (avec ou sans www, http ou https) arrive en une seule redirection.
 <IfModule mod_rewrite.c>
 RewriteEngine On
+RewriteRule ^comprendre-eclipse-solaire-totale-annulaire-partielle(/(index\.html)?)?$ https://eclipsorama.com/guides/comprendre/comprendre-eclipse-solaire-totale-annulaire-partielle/ [R=301,L]
+RewriteRule ^erreurs-horaires-maroc-egypte-eclipse-2027(/(index\.html)?)?$ https://eclipsorama.com/guides/comprendre/erreurs-horaires-maroc-egypte-eclipse-2027/ [R=301,L]
+RewriteRule ^prochaines-eclipses-solaires-france-espagne-maroc-egypte(/(index\.html)?)?$ https://eclipsorama.com/guides/comprendre/prochaines-eclipses-solaires-france-espagne-maroc-egypte/ [R=301,L]
+RewriteRule ^en/how-a-solar-eclipse-works(/(index\.html)?)?$ https://eclipsorama.com/en/guides/understanding-eclipses/how-a-solar-eclipse-works/ [R=301,L]
+RewriteRule ^en/morocco-egypt-time-errors-eclipse-2027(/(index\.html)?)?$ https://eclipsorama.com/en/guides/understanding-eclipses/morocco-egypt-time-errors-eclipse-2027/ [R=301,L]
+RewriteRule ^en/next-solar-eclipses-france-spain-morocco-egypt(/(index\.html)?)?$ https://eclipsorama.com/en/guides/understanding-eclipses/next-solar-eclipses-france-spain-morocco-egypt/ [R=301,L]
+RewriteRule ^es/como-funciona-un-eclipse-solar(/(index\.html)?)?$ https://eclipsorama.com/es/guias/comprender-los-eclipses/como-funciona-un-eclipse-solar/ [R=301,L]
+RewriteRule ^es/errores-horarios-marruecos-egipto-eclipse-2027(/(index\.html)?)?$ https://eclipsorama.com/es/guias/comprender-los-eclipses/errores-horarios-marruecos-egipto-eclipse-2027/ [R=301,L]
+RewriteRule ^es/proximos-eclipses-solares-francia-espana-marruecos-egipto(/(index\.html)?)?$ https://eclipsorama.com/es/guias/comprender-los-eclipses/proximos-eclipses-solares-francia-espana-marruecos-egipto/ [R=301,L]
 RewriteRule ^guides/y-aller-et-se-loger(/(index\.html)?)?$ https://eclipsorama.com/preparer-mon-voyage/ [R=301,L]
 RewriteRule ^en/guides/getting-there-and-staying(/(index\.html)?)?$ https://eclipsorama.com/en/plan-your-trip/ [R=301,L]
 RewriteRule ^es/guias/llegar-y-alojarse(/(index\.html)?)?$ https://eclipsorama.com/es/preparar-mi-viaje/ [R=301,L]
