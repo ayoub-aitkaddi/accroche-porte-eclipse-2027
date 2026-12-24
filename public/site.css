@@ -283,6 +283,9 @@ footer .legal a{text-decoration:none}footer .legal a:hover{text-decoration:under
 .compact .carte-v .act a{font-size:.9em}
 .band.reserver{background:var(--nuit-claire);border-block:2px solid var(--ambre)}
 .rayon.seul .offre .vis{align-self:stretch;display:flex;align-items:center}
+/* TVA des produits numériques (concordance Etsy, 24/12/2026) */
+.tva{font-size:.82em;font-style:italic;opacity:.9;margin:-.2em 0 .7em}
+.offre p.tva{font-size:.8em}
 
 /* En-têtes illustrés */
 .simple.nuit{background:var(--nuit);padding-bottom:clamp(28px,4vw,56px)}.simple.nuit.pano{padding-bottom:0}
