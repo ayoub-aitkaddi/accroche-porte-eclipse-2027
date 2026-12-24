@@ -153,6 +153,24 @@ iframe.s22{display:block;width:100%;height:min(560px,80vh);border:0;border-radiu
 #ville,#dates,#loger,#deplacer,#connecte,#sante,#jour{scroll-margin-top:70px}
 @media(max-width:640px){.barre .ln{font-size:clamp(13px,calc((100vw - 66px)/22.5),16px);column-gap:6px}} /* six liens sur une ligne, même en espagnol */
 
+/* Blog : billet à la une, signature, rubriques, archives, billets liés (refonte « blog2 ») */
+.signature{font-style:italic;font-size:.9em;margin:.2em 0 1em;max-width:none}.signature a{color:var(--clair)}
+.simple .signature{margin-top:-.2em}
+.rubrique{font-family:var(--titre);font-size:.95em;letter-spacing:.04em;margin:0 0 .3em}.rubrique a{text-decoration:none;color:var(--ambre)}.rubrique a:hover{text-decoration:underline}
+.une .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(20px,5vw,80px);align-items:center;padding:clamp(22px,3vw,40px) 0;border-block:1px solid rgba(241,231,201,.45)}
+.une h2{font-size:clamp(30px,4vw,54px);margin:0 0 .35em;max-width:18em}.une h2 a{text-decoration:none}.une h2 a:hover{text-decoration:underline}
+.une .intro{margin-bottom:.6em}.une .phase{width:clamp(110px,15vw,200px)}
+.mois .signature{margin:.35em 0 0;font-size:.85em}.mois .signature a{color:var(--ambre);text-decoration:none}.mois .signature a:hover{text-decoration:underline}
+.mois-index{list-style:none;padding:0;margin:0 0 1em;display:flex;flex-wrap:wrap;gap:6px 28px}.mois-index li{margin:0}.mois-index span,.parcourir span{font-style:italic;font-size:.85em;opacity:.85}
+.parcourir{background:var(--fond-sombre)}.parcourir .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:clamp(20px,4vw,60px)}
+.parcourir h3{margin:0 0 .5em}.parcourir ul{list-style:none;padding:0;margin:0 0 .8em}.parcourir li{margin:.2em 0}.parcourir li a{display:inline-flex;align-items:center;min-height:40px}
+.parcourir [aria-current]{color:var(--clair);text-decoration-color:var(--ambre)}.parcourir p{font-size:.88em;font-style:italic}
+.autour{background:var(--fond-sombre)}.autour .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:clamp(24px,5vw,70px)}
+.autour h2{font-size:clamp(24px,2.6vw,34px)}.lies{list-style:none;padding:0}.lies li{margin:0 0 .9em}.lies a{font-family:var(--titre);color:var(--clair);text-decoration:none;line-height:1.25}.lies a:hover{text-decoration:underline}.lies time{display:block;font-style:italic;font-size:.85em}
+.autour+.suivre .in,.parcourir+.suivre .in{padding-top:34px}
+.une+.band{padding-top:0}
+@media(max-width:760px){.une .in{grid-template-columns:1fr}.une .phase{display:none}}
+
 /* En-têtes illustrés */
 .simple.nuit{background:var(--nuit);padding-bottom:clamp(28px,4vw,56px)}.simple.nuit.pano{padding-bottom:0}
 .tetiere{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,76px);align-items:center}.tetiere h1{font-size:clamp(27px,3.5vw,50px)}

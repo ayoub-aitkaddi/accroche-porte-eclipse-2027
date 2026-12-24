@@ -4,7 +4,7 @@
 
 Full version, with 73 cities: https://eclipsorama.com/llms-full.txt
 
-The [guide](https://eclipsorama.com/en/guides/) is kept up to date, in six chapters. The [blog](https://eclipsorama.com/en/blog/) has dated news ([RSS](https://eclipsorama.com/en/blog/rss.xml)).
+The [guide](https://eclipsorama.com/en/guides/) is kept up to date, in six chapters. The [blog](https://eclipsorama.com/en/blog/) has dated posts in 2 sections ([Eclipse news](https://eclipsorama.com/en/blog/news/), [Behind the scenes](https://eclipsorama.com/en/blog/behind-the-scenes/)), an [archive](https://eclipsorama.com/en/blog/archive/) and feeds ([Atom](https://eclipsorama.com/en/blog/feed.xml), [RSS](https://eclipsorama.com/en/blog/rss.xml)).
 
 ## Guide 1: Choose your city
 - [Chapter contents](https://eclipsorama.com/en/guides/choose-your-city/)
@@ -66,8 +66,8 @@ The [guide](https://eclipsorama.com/en/guides/) is kept up to date, in six chapt
 - [Where to stay in Luxor](https://eclipsorama.com/en/plan-your-trip/where-to-stay-in-luxor/): clear view overhead at 13:02:06 local time, nearby towns inside totality
 
 ## Blog
-- 2026-12-24: [Why Eclipsorama](https://eclipsorama.com/en/blog/why-eclipsorama/)
-- 2026-12-24: [Morocco moved to GMT: why so many pages still get the eclipse time wrong by an hour](https://eclipsorama.com/en/blog/morocco-gmt-eclipse-one-hour-error/)
+- 2026-12-24 (Eclipse news): [Morocco moved to GMT: why so many pages still get the eclipse time wrong by an hour](https://eclipsorama.com/en/blog/morocco-gmt-eclipse-one-hour-error/)
+- 2026-12-24 (Behind the scenes): [Why Eclipsorama](https://eclipsorama.com/en/blog/why-eclipsorama/)
 
 ## Shop
 - [Posters, sold on Etsy, shipped to the US only](https://eclipsorama.com/en/posters/)
