@@ -286,6 +286,14 @@ footer .legal a{text-decoration:none}footer .legal a:hover{text-decoration:under
 /* TVA des produits numériques (concordance Etsy, 24/12/2026) */
 .tva{font-size:.82em;font-style:italic;opacity:.9;margin:-.2em 0 .7em}
 .offre p.tva{font-size:.8em}
+/* Ligne hôteliers en bas des fiches ville et « Se loger » */
+.band.pro{padding-block:18px;text-align:center;font-size:.9em}.band.pro p{margin:0}
+/* Accueil : vitrine de quatre affiches */
+.vitrine{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:1.2em}.vitrine b{display:block;font-family:var(--titre);font-weight:400;color:var(--clair);font-size:1.3em;line-height:1.3}@media(max-width:760px){.vitrine{grid-template-columns:1fr 1fr}}
+/* Accessibilité (25/12/2026) : contrastes à 4,5 au moins, zones de clic à 24 px au moins, sans déplacer le dessin */
+.lg a{padding-inline:3px;margin-inline:-3px;justify-content:center}.barre .lg a::after{left:3px;right:3px}
+.coin73 th a,.achats a,.rubrique a,.mois h3 a,main a[href$=".pdf"],main p>a:only-child:not([class]){padding-block:2px;margin-block:-2px}.compact .carte-v .act a{padding-block:2px;margin-block:-2px}
+.quand span,.mois .signature a,.rubrique a{color:var(--clair)}.nouv .quand,.mois-index span,.parcourir span,.remu{opacity:.92}
 
 /* En-têtes illustrés */
 .simple.nuit{background:var(--nuit);padding-bottom:clamp(28px,4vw,56px)}.simple.nuit.pano{padding-bottom:0}

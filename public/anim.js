@@ -15,5 +15,5 @@ if(!calme&&'IntersectionObserver'in window){const o=new IntersectionObserver(l=>
   x.classList.add('att');x.style.setProperty('--d',Math.min(5,[...x.parentNode.children].indexOf(x))*60+'ms');o.observe(x)})}
 // Affiches : changer la langue des six images, sans quitter la page
 $$('.langues button').forEach(b=>b.onclick=()=>{$$('.langues button').forEach(x=>x.setAttribute('aria-pressed',x===b));
- $$('.aff article img').forEach((m,k)=>setTimeout(()=>{m.classList.add('change');const u=m.getAttribute('src').replace(/-(fr|en|es)\.webp/,'-'+b.dataset.l+'.webp'),p=new Image;p.onload=p.onerror=()=>setTimeout(()=>{m.src=u;m.classList.remove('change')},calme?0:200);p.src=u},calme?0:k*90))});
+ $$('.aff article img').forEach((m,k)=>setTimeout(()=>{m.classList.add('change');const L=x=>x&&x.replace(/-(fr|en|es)(?=(-\d+)?\.webp)/g,'-'+b.dataset.l),u=L(m.getAttribute('src')),j=L(m.getAttribute('srcset')),p=new Image;p.onload=p.onerror=()=>setTimeout(()=>{if(j)m.srcset=j;m.src=u;m.classList.remove('change')},calme?0:200);if(j){p.sizes=m.sizes;p.srcset=j}p.src=u},calme?0:k*90))});
 }
