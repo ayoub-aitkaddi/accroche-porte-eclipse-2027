@@ -35,6 +35,7 @@ The [guide](https://eclipsorama.com/en/guides/) is kept up to date, in six chapt
 - [All the eclipse times, from start to finish](https://eclipsorama.com/en/guides/eclipse-day/full-times/)
 - [Why Morocco’s time changed (and why it matters for the eclipse)](https://eclipsorama.com/en/guides/eclipse-day/morocco-time-eclipse-2027/)
 - [What to do if the sky is cloudy on eclipse day?](https://eclipsorama.com/en/guides/eclipse-day/cloudy-sky-eclipse-2027/)
+- [What to see during totality: the corona, the diamond ring and the planets](https://eclipsorama.com/en/guides/eclipse-day/what-to-see-during-totality-eclipse-2027/)
 - [What to pack for eclipse day on 2 August 2027](https://eclipsorama.com/en/guides/eclipse-day/eclipse-day-bag-2-august-2027/)
 
 ## Guide 4: Watch safely
@@ -67,6 +68,7 @@ The [guide](https://eclipsorama.com/en/guides/) is kept up to date, in six chapt
 - [Where to stay in Luxor](https://eclipsorama.com/en/plan-your-trip/where-to-stay-in-luxor/): clear view overhead at 13:02:06 local time, nearby towns inside totality
 
 ## Blog
+- 2026-12-26 (Behind the scenes): [How we drew the six eclipse posters](https://eclipsorama.com/en/blog/how-we-drew-the-eclipse-posters/)
 - 2026-12-24 (Eclipse news): [Morocco moved to GMT: why so many pages still get the eclipse time wrong by an hour](https://eclipsorama.com/en/blog/morocco-gmt-eclipse-one-hour-error/)
 - 2026-12-24 (Behind the scenes): [Why Eclipsorama](https://eclipsorama.com/en/blog/why-eclipsorama/)
 
