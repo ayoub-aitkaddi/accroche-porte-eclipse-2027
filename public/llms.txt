@@ -21,6 +21,7 @@ The [guide](https://eclipsorama.com/en/guides/) is kept up to date, in six chapt
 - [Tarifa, Cadiz or Malaga: which city should you choose?](https://eclipsorama.com/en/guides/choose-your-city/tarifa-cadiz-or-malaga-eclipse-2027/)
 - [Seeing the 2027 total eclipse in Morocco](https://eclipsorama.com/en/guides/choose-your-city/eclipse-2027-morocco/)
 - [Gibraltar or Tarifa: where to watch the 2 August 2027 eclipse](https://eclipsorama.com/en/guides/choose-your-city/gibraltar-or-tarifa-eclipse-2027/)
+- [Malaga or Seville: why 1 min 56 s of totality beats 98%](https://eclipsorama.com/en/guides/choose-your-city/malaga-or-seville-eclipse-2027/)
 
 ## Guide 2: Getting there and staying
 - [Chapter contents](https://eclipsorama.com/en/plan-your-trip/)
@@ -68,6 +69,7 @@ The [guide](https://eclipsorama.com/en/guides/) is kept up to date, in six chapt
 - [Where to stay in Luxor](https://eclipsorama.com/en/plan-your-trip/where-to-stay-in-luxor/): clear view overhead at 13:02:06 local time, nearby towns inside totality
 
 ## Blog
+- 2026-12-28 (Eclipse news): [217 days to go: where preparations for the 2 August 2027 eclipse stand](https://eclipsorama.com/en/blog/217-days-to-go-eclipse-2-august-2027/)
 - 2026-12-26 (Behind the scenes): [How we drew the six eclipse posters](https://eclipsorama.com/en/blog/how-we-drew-the-eclipse-posters/)
 - 2026-12-24 (Eclipse news): [Morocco moved to GMT: why so many pages still get the eclipse time wrong by an hour](https://eclipsorama.com/en/blog/morocco-gmt-eclipse-one-hour-error/)
 - 2026-12-24 (Behind the scenes): [Why Eclipsorama](https://eclipsorama.com/en/blog/why-eclipsorama/)
