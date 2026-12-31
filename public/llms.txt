@@ -69,6 +69,7 @@ The [guide](https://eclipsorama.com/en/guides/) is kept up to date, in six chapt
 - [Where to stay in Luxor](https://eclipsorama.com/en/plan-your-trip/where-to-stay-in-luxor/): clear view overhead at 13:02:06 local time, nearby towns inside totality
 
 ## Blog
+- 2026-12-31 (Behind the scenes): [What we learned by checking eclipse times for 73 cities](https://eclipsorama.com/en/blog/what-we-learned-checking-73-city-times/)
 - 2026-12-28 (Eclipse news): [217 days to go: where preparations for the 2 August 2027 eclipse stand](https://eclipsorama.com/en/blog/217-days-to-go-eclipse-2-august-2027/)
 - 2026-12-26 (Behind the scenes): [How we drew the six eclipse posters](https://eclipsorama.com/en/blog/how-we-drew-the-eclipse-posters/)
 - 2026-12-24 (Eclipse news): [Morocco moved to GMT: why so many pages still get the eclipse time wrong by an hour](https://eclipsorama.com/en/blog/morocco-gmt-eclipse-one-hour-error/)
